@@ -3,7 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Media pembelajaran IPA interaktif tentang efek rumah kaca, pemanasan global, dan perubahan iklim untuk siswa SMP.">
+    <meta name="theme-color" content="#1673b8">
     <title>LearningScience.site - Media Pembelajaran Interaktif</title>
+    <link rel="preload" as="image" href="templates/ui/background.webp">
     <!-- Font Serif (Playfair Display) & Sans-Serif (Plus Jakarta Sans) -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -2553,6 +2556,7 @@
             .pred-options-grid { grid-template-columns: 1fr; }
             .gas-info-card { grid-template-columns: 1fr; }
             .gas-thumb { width: 100%; height: 120px; }
+            .sim-stage { --sim-zoom: 1; }
         }
 
         /* ================= FOOTER NAVIGATION ================= */
@@ -2886,7 +2890,7 @@
                     </div>
                 </a>
 
-                <a onclick="navigateTo('home'); setTimeout(() => document.getElementById('progres-section').scrollIntoView({behavior:'smooth'}), 100);" class="nav-item">
+                <a onclick="navigateTo('home'); setTimeout(() => document.getElementById('progres-section').scrollIntoView({behavior: prefersReducedMotion() ? 'auto' : 'smooth'}), 100);" class="nav-item">
                     <div class="nav-icon-box" style="color: #0b2e59;">
                         <i class="fa-solid fa-chart-column"></i>
                     </div>
@@ -2962,7 +2966,7 @@
                             <!-- Kartu 1 -->
                             <article class="module-card card-blue">
                                 <div>
-                                    <img src="templates/ui/materi-1.webp" alt="Efek Rumah Kaca" class="module-img">
+                                    <img loading="lazy" decoding="async" src="templates/ui/materi-1.webp" alt="Efek Rumah Kaca" class="module-img">
                                     <div class="module-head">
                                         <span class="badge-num">1</span>
                                         <h3 class="module-title">Efek Rumah Kaca dan Pemanasan Global</h3>
@@ -2978,7 +2982,7 @@
                             <!-- Kartu 2 -->
                             <article class="module-card card-orange">
                                 <div>
-                                    <img src="templates/ui/materi-2.webp" alt="Penyebab Pemanasan Global" class="module-img">
+                                    <img loading="lazy" decoding="async" src="templates/ui/materi-2.webp" alt="Penyebab Pemanasan Global" class="module-img">
                                     <div class="module-head">
                                         <span class="badge-num">2</span>
                                         <h3 class="module-title">Penyebab Pemanasan Global</h3>
@@ -2994,7 +2998,7 @@
                             <!-- Kartu 3 -->
                             <article class="module-card card-green">
                                 <div>
-                                    <img src="templates/ui/materi-3.webp" alt="Dampak Pemanasan Global" class="module-img">
+                                    <img loading="lazy" decoding="async" src="templates/ui/materi-3.webp" alt="Dampak Pemanasan Global" class="module-img">
                                     <div class="module-head">
                                         <span class="badge-num">3</span>
                                         <h3 class="module-title">Dampak Pemanasan Global</h3>
@@ -3010,7 +3014,7 @@
                             <!-- Kartu 4 -->
                             <article class="module-card card-purple">
                                 <div>
-                                    <img src="templates/ui/materi-4.webp" alt="Mitigasi dan Solusi" class="module-img">
+                                    <img loading="lazy" decoding="async" src="templates/ui/materi-4.webp" alt="Mitigasi dan Solusi" class="module-img">
                                     <div class="module-head">
                                         <span class="badge-num">4</span>
                                         <h3 class="module-title">Mitigasi, Adaptasi, dan Solusi Pemanasan Global</h3>
@@ -3166,19 +3170,19 @@
 
                             <div class="phenomena-grid">
                                 <div class="phenomenon-item">
-                                    <img src="templates/bagian1/fenomena-1.webp" alt="Gletser mencair" class="phenomenon-img">
+                                    <img loading="lazy" decoding="async" src="templates/bagian1/fenomena-1.webp" alt="Gletser mencair" class="phenomenon-img">
                                     <span class="img-source">sumber : bbc.com</span>
                                 </div>
                                 <div class="phenomenon-item">
-                                    <img src="templates/bagian1/fenomena-2.webp" alt="Kekeringan lahan" class="phenomenon-img">
+                                    <img loading="lazy" decoding="async" src="templates/bagian1/fenomena-2.webp" alt="Kekeringan lahan" class="phenomenon-img">
                                     <span class="img-source">sumber : jektvnews.disway</span>
                                 </div>
                                 <div class="phenomenon-item">
-                                    <img src="templates/bagian1/fenomena-3.webp" alt="Badai angin kencang" class="phenomenon-img">
+                                    <img loading="lazy" decoding="async" src="templates/bagian1/fenomena-3.webp" alt="Badai angin kencang" class="phenomenon-img">
                                     <span class="img-source">sumber : VOAIndonesia.com</span>
                                 </div>
                                 <div class="phenomenon-item">
-                                    <img src="templates/bagian1/fenomena-4.webp" alt="Kebakaran hutan" class="phenomenon-img">
+                                    <img loading="lazy" decoding="async" src="templates/bagian1/fenomena-4.webp" alt="Kebakaran hutan" class="phenomenon-img">
                                     <span class="img-source">sumber : tribratanews.polri.go.id</span>
                                 </div>
                             </div>
@@ -3317,7 +3321,7 @@
                                 </div>
 
                                 <div class="fact-body">
-                                    <img src="templates/bagian1/fakta-suhu-bumi.webp" alt="Ilustrasi Suhu Bumi" class="fact-img">
+                                    <img loading="lazy" decoding="async" src="templates/bagian1/fakta-suhu-bumi.webp" alt="Ilustrasi Suhu Bumi" class="fact-img">
                                     <p class="fact-text">
                                         Pada periode 2011–2020, suhu rata-rata permukaan Bumi sekitar 1,1°C lebih tinggi dibandingkan periode 1850–1900.
                                     </p>
@@ -3337,17 +3341,17 @@
 
                                 <div class="info-list">
                                     <div class="info-item">
-                                        <img src="templates/bagian1/info-1.webp" alt="Grafik Suhu" class="info-thumb">
+                                        <img loading="lazy" decoding="async" src="templates/bagian1/info-1.webp" alt="Grafik Suhu" class="info-thumb">
                                         <p class="info-text">Suhu rata-rata permukaan Bumi menunjukkan kecenderungan meningkat dalam jangka panjang.</p>
                                     </div>
 
                                     <div class="info-item">
-                                        <img src="templates/bagian1/info-2.webp" alt="Aktivitas Manusia" class="info-thumb">
+                                        <img loading="lazy" decoding="async" src="templates/bagian1/info-2.webp" alt="Aktivitas Manusia" class="info-thumb">
                                         <p class="info-text">Aktivitas manusia meningkatkan konsentrasi beberapa gas rumah kaca di atmosfer.</p>
                                     </div>
 
                                     <div class="info-item">
-                                        <img src="templates/bagian1/info-3.webp" alt="Gas Rumah Kaca" class="info-thumb">
+                                        <img loading="lazy" decoding="async" src="templates/bagian1/info-3.webp" alt="Gas Rumah Kaca" class="info-thumb">
                                         <p class="info-text">Gas rumah kaca berperan dalam menahan sebagian energi panas dalam sistem Bumi.</p>
                                     </div>
                                 </div>
@@ -3367,9 +3371,9 @@
                                 </div>
 
                                 <div class="comparison-box">
-                                    <img src="templates/bagian1/gletser-1901.webp" alt="Kintla Glacier 1901" class="glacier-img">
+                                    <img loading="lazy" decoding="async" src="templates/bagian1/gletser-1901.webp" alt="Kintla Glacier 1901" class="glacier-img">
                                     <i class="fa-solid fa-arrow-right arrow-between"></i>
-                                    <img src="templates/bagian1/gletser-2019.webp" alt="Kintla Glacier 2019" class="glacier-img">
+                                    <img loading="lazy" decoding="async" src="templates/bagian1/gletser-2019.webp" alt="Kintla Glacier 2019" class="glacier-img">
                                 </div>
 
                                 <p class="comparison-caption">Perubahan Gletser Kintla dari Masa ke Masa</p>
@@ -3486,7 +3490,7 @@
                                     <h2 class="card-title">A. Amati Prosesnya</h2>
                                 </div>
 
-                                <img src="templates/bagian1/proses-efek-rumah-kaca.webp" alt="Proses Efek Rumah Kaca" class="process-img">
+                                <img loading="lazy" decoding="async" src="templates/bagian1/proses-efek-rumah-kaca.webp" alt="Proses Efek Rumah Kaca" class="process-img">
                             </section>
 
                             <!-- C. Apakah Semua Gas Rumah Kaca Memiliki Potensi Pemanasan yang Sama? -->
@@ -3694,7 +3698,7 @@
                                 </div>
 
                                 <div class="chart-layout">
-                                    <img src="templates/bagian1/grafik-suhu-global.webp" alt="Grafik Anomali Suhu Global" class="chart-img">
+                                    <img loading="lazy" decoding="async" src="templates/bagian1/grafik-suhu-global.webp" alt="Grafik Anomali Suhu Global" class="chart-img">
 
                                     <div class="legend-box">
                                         <h3 class="legend-title">Keterangan</h3>
@@ -3907,7 +3911,7 @@
 
                             <div class="case-body">
                                 <div class="case-photo-wrap">
-                                    <img src="templates/bagian1/kasus-karhutla.webp" alt="Kebakaran hutan dan lahan" class="case-img">
+                                    <img loading="lazy" decoding="async" src="templates/bagian1/kasus-karhutla.webp" alt="Kebakaran hutan dan lahan" class="case-img">
                                     <span class="source-note">sumber: kompas.com</span>
                                 </div>
 
@@ -3987,7 +3991,7 @@
                                 <h3 class="fact-col-title">Perubahan Suhu Udara Indonesia</h3>
                                 <div class="fact-col-body">
                                     <div class="fact-media-wrap">
-                                        <img src="templates/bagian1/fakta-suhu-indonesia.webp" alt="Grafik Suhu Indonesia" class="fact-thumb-img">
+                                        <img loading="lazy" decoding="async" src="templates/bagian1/fakta-suhu-indonesia.webp" alt="Grafik Suhu Indonesia" class="fact-thumb-img">
                                         <span class="source-note">sumber: BMKG, Iklim Indonesia Tahun 2024</span>
                                     </div>
                                     <p class="fact-desc-text">
@@ -4001,7 +4005,7 @@
                                 <h3 class="fact-col-title">Kondisi Kemarau dan Curah Hujan</h3>
                                 <div class="fact-col-body">
                                     <div class="fact-media-wrap">
-                                        <img src="templates/bagian1/fakta-kemarau-hujan.webp" alt="Peta Kemarau dan Curah Hujan" class="fact-thumb-img">
+                                        <img loading="lazy" decoding="async" src="templates/bagian1/fakta-kemarau-hujan.webp" alt="Peta Kemarau dan Curah Hujan" class="fact-thumb-img">
                                         <span class="source-note">sumber: BMKG, Analisis Perkembangan Musim Kemarau 2024</span>
                                     </div>
                                     <p class="fact-desc-text">
@@ -4270,7 +4274,7 @@
                                 <div class="card-icon icon-chart"><i class="fa-solid fa-chart-bar"></i></div>
                                 <div><h2 class="card-title">A. Amati Datanya!</h2></div>
                             </div>
-                            <img src="templates/bagian2/grafik-emisi-sektor.webp" alt="Emisi Gas Rumah Kaca Berdasarkan Sektor" class="process-img" style="height: 330px; object-fit: contain; background: #ffffff;">
+                            <img loading="lazy" decoding="async" src="templates/bagian2/grafik-emisi-sektor.webp" alt="Emisi Gas Rumah Kaca Berdasarkan Sektor" class="process-img" style="height: 330px; object-fit: contain; background: #ffffff;">
                             <p class="source-note">sumber : Climate Watch (2026)</p>
                         </section>
 
@@ -4289,7 +4293,7 @@
                             </div>
                             <div style="display:flex; flex-direction:column; gap:10px;">
                                 <div class="match-grid">
-                                    <div class="match-activity-box"><img src="templates/bagian2/kendaraan.webp" alt=""><span>Penggunaan kendaraan untuk bepergian.</span></div>
+                                    <div class="match-activity-box"><img loading="lazy" decoding="async" src="templates/bagian2/kendaraan.webp" alt=""><span>Penggunaan kendaraan untuk bepergian.</span></div>
                                     <span class="match-arrow"><i class="fa-solid fa-arrow-right"></i></span>
                                     <select id="b2_s2_m1" class="match-select">
                                         <option value="">Pilih sektor....</option>
@@ -4297,7 +4301,7 @@
                                     </select>
                                 </div>
                                 <div class="match-grid">
-                                    <div class="match-activity-box"><img src="templates/bagian2/batubara.webp" alt=""><span>Penggunaan batu bara untuk menghasilkan listrik.</span></div>
+                                    <div class="match-activity-box"><img loading="lazy" decoding="async" src="templates/bagian2/batubara.webp" alt=""><span>Penggunaan batu bara untuk menghasilkan listrik.</span></div>
                                     <span class="match-arrow"><i class="fa-solid fa-arrow-right"></i></span>
                                     <select id="b2_s2_m2" class="match-select">
                                         <option value="">Pilih sektor....</option>
@@ -4305,7 +4309,7 @@
                                     </select>
                                 </div>
                                 <div class="match-grid">
-                                    <div class="match-activity-box"><img src="templates/bagian2/ternak.webp" alt=""><span>Kegiatan peternakan dan pertanian.</span></div>
+                                    <div class="match-activity-box"><img loading="lazy" decoding="async" src="templates/bagian2/ternak.webp" alt=""><span>Kegiatan peternakan dan pertanian.</span></div>
                                     <span class="match-arrow"><i class="fa-solid fa-arrow-right"></i></span>
                                     <select id="b2_s2_m3" class="match-select">
                                         <option value="">Pilih sektor....</option>
@@ -4313,7 +4317,7 @@
                                     </select>
                                 </div>
                                 <div class="match-grid">
-                                    <div class="match-activity-box"><img src="templates/bagian2/pabrik.webp" alt=""><span>Kegiatan produksi di pabrik dan konstruksi bangunan.</span></div>
+                                    <div class="match-activity-box"><img loading="lazy" decoding="async" src="templates/bagian2/pabrik.webp" alt=""><span>Kegiatan produksi di pabrik dan konstruksi bangunan.</span></div>
                                     <span class="match-arrow"><i class="fa-solid fa-arrow-right"></i></span>
                                     <select id="b2_s2_m4" class="match-select">
                                         <option value="">Pilih sektor....</option>
@@ -4321,7 +4325,7 @@
                                     </select>
                                 </div>
                                 <div class="match-grid">
-                                    <div class="match-activity-box"><img src="templates/bagian2/sampah.webp" alt=""><span>Pembangunan dan pengolahan sampah.</span></div>
+                                    <div class="match-activity-box"><img loading="lazy" decoding="async" src="templates/bagian2/sampah.webp" alt=""><span>Pembangunan dan pengolahan sampah.</span></div>
                                     <span class="match-arrow"><i class="fa-solid fa-arrow-right"></i></span>
                                     <select id="b2_s2_m5" class="match-select">
                                         <option value="">Pilih sektor....</option>
@@ -4397,7 +4401,7 @@
                                         <li>Pembakaran limbah serta hutan biologis, seperti pohon dan bahan organik lainnya.</li>
                                         <li>Reaksi kimia tertentu, misalnya dalam produksi semen.</li>
                                     </ul>
-                                    <img src="templates/bagian2/co2.webp" alt="Sumber CO2" class="gas-thumb">
+                                    <img loading="lazy" decoding="async" src="templates/bagian2/co2.webp" alt="Sumber CO2" class="gas-thumb">
                                 </div>
                                 <div class="gas-info-card">
                                     <div class="gas-formula-box"><span class="gas-formula">CH<sub>4</sub></span><span class="gas-name">Metana</span></div>
@@ -4406,7 +4410,7 @@
                                         <li>Produksi, pengolahan, dan penggunaan bahan bakar fosil.</li>
                                         <li>Pembusukan limbah organik di tempat pembuangan akhir (TPA).</li>
                                     </ul>
-                                    <img src="templates/bagian2/ch4.webp" alt="Sumber CH4" class="gas-thumb">
+                                    <img loading="lazy" decoding="async" src="templates/bagian2/ch4.webp" alt="Sumber CH4" class="gas-thumb">
                                 </div>
                                 <div class="gas-info-card">
                                     <div class="gas-formula-box"><span class="gas-formula">N<sub>2</sub>O</span><span class="gas-name">Dinitrogen Oksida</span></div>
@@ -4414,7 +4418,7 @@
                                         <li>Aktivitas pertanian, terutama penggunaan pupuk nitrogen.</li>
                                         <li>Produksi bahan kimia dan pembakaran bahan bakar fosil.</li>
                                     </ul>
-                                    <img src="templates/bagian2/n2o.webp" alt="Sumber N2O" class="gas-thumb">
+                                    <img loading="lazy" decoding="async" src="templates/bagian2/n2o.webp" alt="Sumber N2O" class="gas-thumb">
                                 </div>
                             </div>
                             <p class="source-note">Sumber : EPA Global Greenhouse Gas Overview</p>
@@ -4612,14 +4616,14 @@
                                 </div>
                             </div>
                             <div class="activity-chips-grid" id="b2ActivityChips">
-                                <div class="activity-chip" onclick="toggleChip(this)"><img src="templates/bagian2/chip-mobil.webp" alt=""><span>Mengendarai Mobil</span></div>
-                                <div class="activity-chip" onclick="toggleChip(this)"><img src="templates/bagian2/chip-lampu.webp" alt=""><span>Menyalakan Lampu</span></div>
-                                <div class="activity-chip" onclick="toggleChip(this)"><img src="templates/bagian2/chip-kompor.webp" alt=""><span>Memasak dengan Kompor Gas</span></div>
-                                <div class="activity-chip" onclick="toggleChip(this)"><img src="templates/bagian2/chip-sepeda.webp" alt=""><span>Bersepeda</span></div>
-                                <div class="activity-chip" onclick="toggleChip(this)"><img src="templates/bagian2/chip-pabrik.webp" alt=""><span>Aktivitas Pabrik</span></div>
-                                <div class="activity-chip" onclick="toggleChip(this)"><img src="templates/bagian2/chip-belanja.webp" alt=""><span>Berbelanja</span></div>
-                                <div class="activity-chip" onclick="toggleChip(this)"><img src="templates/bagian2/chip-tpa.webp" alt=""><span>Penguraian Sampah Organik di TPA</span></div>
-                                <div class="activity-chip" onclick="toggleChip(this)"><img src="templates/bagian2/chip-pesawat.webp" alt=""><span>Naik Pesawat</span></div>
+                                <div class="activity-chip" onclick="toggleChip(this)"><img loading="lazy" decoding="async" src="templates/bagian2/chip-mobil.webp" alt=""><span>Mengendarai Mobil</span></div>
+                                <div class="activity-chip" onclick="toggleChip(this)"><img loading="lazy" decoding="async" src="templates/bagian2/chip-lampu.webp" alt=""><span>Menyalakan Lampu</span></div>
+                                <div class="activity-chip" onclick="toggleChip(this)"><img loading="lazy" decoding="async" src="templates/bagian2/chip-kompor.webp" alt=""><span>Memasak dengan Kompor Gas</span></div>
+                                <div class="activity-chip" onclick="toggleChip(this)"><img loading="lazy" decoding="async" src="templates/bagian2/chip-sepeda.webp" alt=""><span>Bersepeda</span></div>
+                                <div class="activity-chip" onclick="toggleChip(this)"><img loading="lazy" decoding="async" src="templates/bagian2/chip-pabrik.webp" alt=""><span>Aktivitas Pabrik</span></div>
+                                <div class="activity-chip" onclick="toggleChip(this)"><img loading="lazy" decoding="async" src="templates/bagian2/chip-belanja.webp" alt=""><span>Berbelanja</span></div>
+                                <div class="activity-chip" onclick="toggleChip(this)"><img loading="lazy" decoding="async" src="templates/bagian2/chip-tpa.webp" alt=""><span>Penguraian Sampah Organik di TPA</span></div>
+                                <div class="activity-chip" onclick="toggleChip(this)"><img loading="lazy" decoding="async" src="templates/bagian2/chip-pesawat.webp" alt=""><span>Naik Pesawat</span></div>
                             </div>
                         </section>
 
@@ -4743,7 +4747,7 @@
     </div>
 
     <!-- TOAST NOTIFICATION -->
-    <div id="toastNotice" class="toast-notice"></div>
+    <div id="toastNotice" class="toast-notice" role="status" aria-live="polite"></div>
 
     <script>
         /* ================= STATE & AUTH NAVIGATION ================= */
@@ -4799,6 +4803,10 @@
             document.getElementById('appSidebar').classList.toggle('open');
         }
 
+        function prefersReducedMotion() {
+            return !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+        }
+
         /* ================= PAGE ROUTING ================= */
         function navigateTo(pageId) {
             document.querySelectorAll('.subpage').forEach(p => p.classList.remove('active-page'));
@@ -4822,10 +4830,32 @@
 
             // Tutup sidebar mobile jika terbuka
             document.getElementById('appSidebar').classList.remove('open');
-            window.scrollTo({ top: 0, behavior: 'smooth' });
+            window.scrollTo({ top: 0, behavior: prefersReducedMotion() ? 'auto' : 'smooth' });
+        }
+
+        const BAGIAN1_ANSWER_PAGES = ['step1', 'step2', 'step3', 'step4', 'step5', 'step6'];
+
+        function checkAnswersComplete(pageIds) {
+            const empty = [];
+            pageIds.forEach(id => {
+                const page = document.getElementById('page-' + id);
+                if (!page) return;
+                page.querySelectorAll('textarea, input[type="text"], input:not([type])').forEach(el => {
+                    if (!el.value.trim()) empty.push(el);
+                });
+            });
+            if (!empty.length) return true;
+            const first = empty[0];
+            const page = first.closest('.subpage');
+            if (page) navigateTo(page.id.replace(/^page-/, ''));
+            first.focus({ preventScroll: true });
+            first.scrollIntoView({ block: 'center', behavior: prefersReducedMotion() ? 'auto' : 'smooth' });
+            showToast(`Masih ada ${empty.length} jawaban kosong. Lengkapi dulu ya!`);
+            return false;
         }
 
         function finishBagian1() {
+            if (!checkAnswersComplete(BAGIAN1_ANSWER_PAGES)) return;
             showToast('Hebat! Jawaban Bagian 1 berhasil disimpan.');
             navigateTo('home');
         }
@@ -5070,7 +5100,10 @@
             el.classList.toggle('selected');
         }
 
+        const BAGIAN2_ANSWER_PAGES = ['b2-step1', 'b2-step2', 'b2-step3', 'b2-step4', 'b2-step5', 'b2-step6'];
+
         function finishBagian2() {
+            if (!checkAnswersComplete(BAGIAN2_ANSWER_PAGES)) return;
             const circles = document.querySelectorAll('#progres-section .step-circle');
             if (circles[1]) circles[1].classList.add('completed');
             const fill = document.getElementById('homeProgressFill');
@@ -5091,7 +5124,8 @@
         });
 
         (() => {
-            const MIN = 0.5, MAX = 1, STEP = 0.05, DEFAULT = 0.75;
+            const MIN = 0.5, MAX = 1, STEP = 0.05;
+            const DEFAULT = window.matchMedia('(max-width: 820px)').matches ? 1 : 0.75;
             document.querySelectorAll('.sim-zoom-ctrl').forEach(ctrl => {
                 const card = ctrl.closest('.sim-full-card');
                 const stage = card ? card.querySelector('.sim-stage') : null;
@@ -5100,6 +5134,10 @@
                 const inBtn = ctrl.querySelector('[data-sim-zoom="in"]');
                 const resetBtn = ctrl.querySelector('[data-sim-zoom="reset"]');
                 if (!stage) return;
+                if (resetBtn) {
+                    resetBtn.title = `Kembalikan ke ${Math.round(DEFAULT * 100)}%`;
+                    resetBtn.setAttribute('aria-label', `Kembalikan ke ${Math.round(DEFAULT * 100)}%`);
+                }
                 let zoom = DEFAULT;
                 const apply = () => {
                     zoom = Math.round(Math.min(MAX, Math.max(MIN, zoom)) * 100) / 100;
