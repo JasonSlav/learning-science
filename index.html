@@ -2559,6 +2559,202 @@
             .sim-stage { --sim-zoom: 1; }
         }
 
+        /* ================= BAGIAN 3 STYLES ================= */
+        .b3-intro-card {
+            display: grid;
+            grid-template-columns: 1.2fr 0.95fr;
+            gap: 24px;
+            align-items: center;
+        }
+        .b3-intro-copy p {
+            font-family: 'Playfair Display', serif;
+            font-size: 0.94rem;
+            color: #1e293b;
+            line-height: 1.65;
+            margin-bottom: 14px;
+        }
+        .b3-polaroid-collage {
+            position: relative;
+            min-height: 310px;
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 14px;
+        }
+        .b3-polaroid {
+            background: #ffffff;
+            padding: 8px 8px 14px;
+            border-radius: 10px;
+            border: 1px solid #cbd5e1;
+            box-shadow: 0 10px 24px rgba(15, 23, 42, 0.12);
+        }
+        .b3-polaroid:nth-child(1) { transform: rotate(-3deg); }
+        .b3-polaroid:nth-child(2) { transform: rotate(2.5deg); margin-top: 12px; }
+        .b3-polaroid:nth-child(3) { transform: rotate(2deg); }
+        .b3-polaroid:nth-child(4) { transform: rotate(-2.5deg); margin-top: -10px; }
+        .b3-polaroid img {
+            width: 100%;
+            height: 126px;
+            object-fit: cover;
+            border-radius: 6px;
+            display: block;
+        }
+
+        .b3-pager-bar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            flex-wrap: wrap;
+            margin-bottom: 16px;
+        }
+        .b3-pager-pills {
+            display: flex;
+            gap: 8px;
+        }
+        .b3-pager-btn {
+            border: 1.5px solid #cbd5e1;
+            background: #ffffff;
+            color: #0b2e59;
+            font-weight: 700;
+            font-size: 0.8rem;
+            padding: 7px 16px;
+            border-radius: 999px;
+            cursor: pointer;
+            transition: all 0.18s ease;
+        }
+        .b3-pager-btn.active {
+            background: #1673b8;
+            border-color: #1673b8;
+            color: #ffffff;
+            box-shadow: 0 4px 12px rgba(22, 115, 184, 0.22);
+        }
+
+        .b3-video-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+        .b3-video-card {
+            background: #ffffff;
+            border: 1.5px solid #bae6fd;
+            border-radius: 18px;
+            padding: 14px;
+            box-shadow: 0 4px 18px rgba(15, 23, 42, 0.05);
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+        .b3-source-pill {
+            background: #165a9e;
+            color: #ffffff;
+            font-family: 'Playfair Display', serif;
+            font-style: italic;
+            font-size: 0.86rem;
+            text-align: center;
+            padding: 9px 14px;
+            border-radius: 999px;
+        }
+
+        .b3-gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 16px;
+        }
+        .b3-gallery-card {
+            background: #ffffff;
+            border: 1.5px solid #93c5fd;
+            border-radius: 18px;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            box-shadow: 0 4px 16px rgba(15, 23, 42, 0.05);
+        }
+        .b3-gallery-img {
+            width: 100%;
+            height: 155px;
+            object-fit: cover;
+            display: block;
+        }
+        .b3-gallery-label {
+            background: #165a9e;
+            color: #ffffff;
+            font-family: 'Playfair Display', serif;
+            font-size: 0.78rem;
+            font-weight: 700;
+            text-align: center;
+            padding: 8px 10px;
+            margin: 10px 12px 6px;
+            border-radius: 999px;
+            letter-spacing: 0.3px;
+        }
+        .b3-gallery-body {
+            padding: 4px 14px 14px;
+            display: flex;
+            flex-direction: column;
+            flex: 1;
+            justify-content: space-between;
+            gap: 10px;
+        }
+        .b3-gallery-desc {
+            font-family: 'Playfair Display', serif;
+            font-size: 0.8rem;
+            color: #1e293b;
+            line-height: 1.48;
+            text-align: center;
+        }
+
+        .b3-evidence-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 18px;
+        }
+        .b3-evidence-card {
+            background: #ffffff;
+            border: 1.5px solid #93c5fd;
+            border-radius: 18px;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            box-shadow: 0 4px 16px rgba(15, 23, 42, 0.05);
+        }
+        .b3-evidence-title {
+            background: #165a9e;
+            color: #ffffff;
+            font-family: 'Playfair Display', serif;
+            font-size: 0.88rem;
+            font-weight: 700;
+            text-align: center;
+            padding: 12px 14px;
+            line-height: 1.35;
+        }
+        .b3-evidence-img {
+            width: 100%;
+            height: 195px;
+            object-fit: contain;
+            background: #ffffff;
+            border-bottom: 1px solid #e2e8f0;
+            padding: 8px;
+        }
+        .b3-evidence-body {
+            padding: 14px;
+            display: flex;
+            flex-direction: column;
+            flex: 1;
+            justify-content: space-between;
+            gap: 12px;
+        }
+
+        @media (max-width: 1150px) {
+            .b3-gallery-grid { grid-template-columns: repeat(2, 1fr); }
+            .b3-evidence-grid { grid-template-columns: 1fr; }
+        }
+        @media (max-width: 820px) {
+            .b3-intro-card,
+            .b3-video-grid,
+            .b3-gallery-grid { grid-template-columns: 1fr; }
+        }
+
+
         /* ================= FOOTER NAVIGATION ================= */
         .bottom-nav {
             display: flex;
@@ -2874,7 +3070,7 @@
                     </div>
                 </a>
 
-                <a onclick="showToast('Materi Bagian 3 akan segera tersedia!')" class="nav-item">
+                <a onclick="navigateTo('b3-step1')" class="nav-item" id="nav-bagian3">
                     <img src="templates/ui/icon-b3.webp" alt="Bagian 3" class="nav-thumb">
                     <div class="nav-text">
                         <span class="nav-title">Bagian 3</span>
@@ -3005,7 +3201,7 @@
                                     </div>
                                     <p class="module-desc">Menganalisis berbagai dampak pemanasan global bagi kehidupan di Bumi.</p>
                                 </div>
-                                <button type="button" onclick="showToast('Materi Bagian 3 akan segera tersedia!')" class="btn-module">
+                                <button type="button" onclick="navigateTo('b3-step1')" class="btn-module">
                                     <span>Mulai Belajar</span>
                                     <i class="fa-solid fa-arrow-right"></i>
                                 </button>
@@ -4525,10 +4721,15 @@
                                 <div class="card-icon icon-anim"><i class="fa-solid fa-film"></i></div>
                                 <div><h2 class="card-title">B. Amati Animasi : Dua Fenomena, Dua Peran Berbeda!</h2></div>
                             </div>
-                            <div class="coming-soon-box">
-                                <i class="fa-solid fa-hourglass-half"></i>
-                                <span class="cs-title">COMING SOON</span>
-                                <span class="cs-desc">Animasi perbedaan lapisan ozon dan gas rumah kaca akan segera hadir.</span>
+                            <div class="video-wrapper">
+                                <iframe
+                                    src="https://www.youtube-nocookie.com/embed/pD7iVi_k-GY?rel=0&amp;playsinline=1"
+                                    title="Animasi: Dua Fenomena, Dua Peran Berbeda"
+                                    loading="lazy"
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                    referrerpolicy="strict-origin-when-cross-origin"
+                                    allowfullscreen>
+                                </iframe>
                             </div>
                         </section>
 
@@ -4754,6 +4955,325 @@
                 </main>
             </div>
 
+            <!-- ============================================================= -->
+            <!-- PAGE: BAGIAN 3 - STEP 1 (15.jpg)                              -->
+            <!-- ============================================================= -->
+            <div id="page-b3-step1" class="subpage">
+                <section class="page-hero">
+                    <div class="page-hero-inner">
+                        <nav class="breadcrumb">
+                            <a onclick="navigateTo('home')">Beranda</a>
+                            <i class="fa-solid fa-chevron-right" style="font-size: 0.65rem;"></i>
+                            <a onclick="navigateTo('b3-step1')">Bagian 3</a>
+                            <i class="fa-solid fa-chevron-right" style="font-size: 0.65rem;"></i>
+                            <span class="current">1. Mengamati Perubahan Lingkungan</span>
+                        </nav>
+                        <h1 class="page-title">1. Perubahan Lingkungan di Sekitar Kita</h1>
+                        <p class="page-desc">
+                            Setelah mempelajari penyebab pemanasan global pada bagian sebelumnya, pembahasan selanjutnya berfokus pada berbagai dampak yang ditimbulkan terhadap lingkungan. Melalui pengamatan terhadap berbagai fenomena, peserta didik akan mengenali perubahan kondisi lingkungan serta keterkaitannya dengan pemanasan global.
+                        </p>
+                    </div>
+                </section>
+
+                <main class="content">
+                    <div class="stepper-card" data-b3-step="1"></div>
+
+                    <section class="card-box b3-intro-card">
+                        <div class="b3-intro-copy">
+                            <p>
+                                Lingkungan di sekitar kita senantiasa mengalami perubahan. Kondisi lingkungan pada masa lalu belum tentu sama dengan kondisi saat ini. Perubahan tersebut dapat dipengaruhi oleh berbagai faktor, seperti aktivitas manusia, kondisi alam, dan perubahan iklim. Ada perubahan yang berlangsung secara bertahap, tetapi ada pula yang terjadi dalam waktu relatif singkat.
+                            </p>
+                            <p>
+                                Salah satu faktor yang memengaruhi perubahan lingkungan adalah pemanasan global. Peningkatan suhu rata-rata bumi dapat memengaruhi berbagai sistem alam, mulai dari atmosfer, daratan, hingga perairan. Perubahan tersebut dapat mengganggu keseimbangan ekosistem, ketersediaan sumber daya alam, serta kehidupan manusia dan makhluk hidup lainnya. Oleh karena itu, diperlukan pemahaman melalui pengamatan terhadap berbagai fenomena dan bukti ilmiah.
+                            </p>
+                            <p class="source-note" style="text-align: left;">
+                                sumber gambar : gagreennetwork.id, voaindonesia.com, Sarasota County, lestari.kompas.com
+                            </p>
+                        </div>
+
+                        <div class="b3-polaroid-collage">
+                            <div class="b3-polaroid"><img src="templates/bagian3/lahan-kering.webp" alt="Lahan kering"></div>
+                            <div class="b3-polaroid"><img src="templates/bagian3/banjir-pemukiman.webp" alt="Banjir permukiman"></div>
+                            <div class="b3-polaroid"><img src="templates/bagian3/abrasi-pantai2.webp" alt="Abrasi pantai"></div>
+                            <div class="b3-polaroid"><img src="templates/bagian3/peningkatan-suhu.webp" alt="Peningkatan suhu"></div>
+                        </div>
+                    </section>
+
+                    <div class="bottom-nav">
+                        <button type="button" onclick="navigateTo('home')" class="btn-nav btn-prev"><i class="fa-solid fa-arrow-left"></i><span>Sebelumnya</span></button>
+                        <button type="button" onclick="navigateTo('b3-step2')" class="btn-nav btn-next"><span>Selanjutnya</span><i class="fa-solid fa-arrow-right"></i></button>
+                    </div>
+                </main>
+            </div>
+
+            <!-- ============================================================= -->
+            <!-- PAGE: BAGIAN 3 - STEP 2 (16.jpg & 17.jpg)                     -->
+            <!-- ============================================================= -->
+            <div id="page-b3-step2" class="subpage">
+                <section class="page-hero">
+                    <div class="page-hero-inner">
+                        <nav class="breadcrumb">
+                            <a onclick="navigateTo('home')">Beranda</a>
+                            <i class="fa-solid fa-chevron-right" style="font-size: 0.65rem;"></i>
+                            <a onclick="navigateTo('b3-step1')">Bagian 3</a>
+                            <i class="fa-solid fa-chevron-right" style="font-size: 0.65rem;"></i>
+                            <span class="current">2. Menelusuri Bukti Perubahan Lingkungan</span>
+                        </nav>
+                        <h1 class="page-title">2. Berbagai Fenomena Perubahan Lingkungan</h1>
+                        <p class="page-desc">
+                            Perubahan lingkungan dapat terjadi di berbagai wilayah dan memengaruhi kehidupan di sekitar kita. Melalui tayangan berikut, amati berbagai fenomena yang terjadi pada lingkungan dan makhluk hidup.
+                        </p>
+                    </div>
+                </section>
+
+                <main class="content">
+                    <div class="stepper-card" data-b3-step="2"></div>
+
+                    <section class="card-box">
+                        <div class="b3-pager-bar">
+                            <span class="card-subtitle" style="margin:0;">Pilih halaman tayangan untuk mengamati seluruh bukti video.</span>
+                            <div class="b3-pager-pills">
+                                <button type="button" class="b3-pager-btn active" data-b3-group="video" data-page="1" onclick="switchB3Pager('video', 1, this)">Tayangan 1–2</button>
+                                <button type="button" class="b3-pager-btn" data-b3-group="video" data-page="2" onclick="switchB3Pager('video', 2, this)">Tayangan 3–4</button>
+                            </div>
+                        </div>
+
+                        <div class="b3-video-grid" data-b3-page="video-1">
+                            <article class="b3-video-card">
+                                <div class="video-wrapper">
+                                    <iframe
+                                        src="https://www.youtube-nocookie.com/embed/ixWpaNt0AtM?rel=0&amp;playsinline=1"
+                                        title="Tayangan 1: Dampak Perubahan Iklim - BBC News Indonesia"
+                                        loading="lazy"
+                                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                        referrerpolicy="strict-origin-when-cross-origin"
+                                        allowfullscreen>
+                                    </iframe>
+                                </div>
+                                <div class="b3-source-pill">sumber : BBC News Indonesia</div>
+                            </article>
+                            <article class="b3-video-card">
+                                <div class="video-wrapper">
+                                    <iframe
+                                        src="https://www.youtube-nocookie.com/embed/jWH_U0Iy9Hc?rel=0&amp;playsinline=1"
+                                        title="Tayangan 2: Dampak Perubahan Iklim - BBC News Indonesia"
+                                        loading="lazy"
+                                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                        referrerpolicy="strict-origin-when-cross-origin"
+                                        allowfullscreen>
+                                    </iframe>
+                                </div>
+                                <div class="b3-source-pill">sumber : BBC News Indonesia</div>
+                            </article>
+                        </div>
+
+                        <div class="b3-video-grid" data-b3-page="video-2" style="display:none;">
+                            <article class="b3-video-card">
+                                <div class="video-wrapper">
+                                    <iframe
+                                        src="https://www.youtube-nocookie.com/embed/eTon6Yiquxw?rel=0&amp;playsinline=1"
+                                        title="Tayangan 3: Dampak Perubahan Iklim - Metro TV"
+                                        loading="lazy"
+                                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                        referrerpolicy="strict-origin-when-cross-origin"
+                                        allowfullscreen>
+                                    </iframe>
+                                </div>
+                                <div class="b3-source-pill">sumber : Metro TV</div>
+                            </article>
+                            <article class="b3-video-card">
+                                <div class="video-wrapper">
+                                    <iframe
+                                        src="https://www.youtube-nocookie.com/embed/W6GelFeaYwk?rel=0&amp;playsinline=1"
+                                        title="Tayangan 4: Dampak Perubahan Iklim - KOMPAS.com"
+                                        loading="lazy"
+                                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                        referrerpolicy="strict-origin-when-cross-origin"
+                                        allowfullscreen>
+                                    </iframe>
+                                </div>
+                                <div class="b3-source-pill">sumber : KOMPAS.com</div>
+                            </article>
+                        </div>
+                    </section>
+
+                    <div class="bottom-nav">
+                        <button type="button" onclick="navigateTo('b3-step1')" class="btn-nav btn-prev"><i class="fa-solid fa-arrow-left"></i><span>Sebelumnya</span></button>
+                        <button type="button" onclick="navigateTo('b3-step3')" class="btn-nav btn-next"><span>Selanjutnya</span><i class="fa-solid fa-arrow-right"></i></button>
+                    </div>
+                </main>
+            </div>
+
+            <!-- ============================================================= -->
+            <!-- PAGE: BAGIAN 3 - STEP 3 (18.jpg & 19.jpg)                     -->
+            <!-- ============================================================= -->
+            <div id="page-b3-step3" class="subpage">
+                <section class="page-hero">
+                    <div class="page-hero-inner">
+                        <nav class="breadcrumb">
+                            <a onclick="navigateTo('home')">Beranda</a>
+                            <i class="fa-solid fa-chevron-right" style="font-size: 0.65rem;"></i>
+                            <a onclick="navigateTo('b3-step1')">Bagian 3</a>
+                            <i class="fa-solid fa-chevron-right" style="font-size: 0.65rem;"></i>
+                            <span class="current">3. Menjelajahi Dampak Pemanasan Global</span>
+                        </nav>
+                        <h1 class="page-title">3. Galeri Fenomena Perubahan Lingkungan</h1>
+                        <p class="page-desc">
+                            Berbagai perubahan lingkungan dapat diamati melalui fenomena yang terjadi di sekitar kita maupun di berbagai wilayah dunia. Berikut beberapa contoh fenomena yang berkaitan dengan dampak pemanasan global.
+                        </p>
+                    </div>
+                </section>
+
+                <main class="content">
+                    <div class="stepper-card" data-b3-step="3"></div>
+
+                    <section class="card-box">
+                        <div class="b3-pager-bar">
+                            <span class="card-subtitle" style="margin:0;">Galeri dampak pemanasan global (Halaman 1 &amp; 2).</span>
+                            <div class="b3-pager-pills">
+                                <button type="button" class="b3-pager-btn active" data-b3-group="gallery" data-page="1" onclick="switchB3Pager('gallery', 1, this)">Galeri 1–4</button>
+                                <button type="button" class="b3-pager-btn" data-b3-group="gallery" data-page="2" onclick="switchB3Pager('gallery', 2, this)">Galeri 5–8</button>
+                            </div>
+                        </div>
+
+                        <div class="b3-gallery-grid" data-b3-page="gallery-1">
+                            <article class="b3-gallery-card">
+                                <img src="templates/bagian3/kekeringan.webp" alt="Kekeringan" class="b3-gallery-img">
+                                <div class="b3-gallery-label">KEKERINGAN</div>
+                                <div class="b3-gallery-body">
+                                    <p class="b3-gallery-desc">Peningkatan suhu dapat memperbesar penguapan sehingga mengurangi kelembapan tanah dan meningkatkan risiko kekeringan.</p>
+                                    <p class="source-note">sumber : BBC.com</p>
+                                </div>
+                            </article>
+                            <article class="b3-gallery-card">
+                                <img src="templates/bagian3/kebakaran-hutan.webp" alt="Kebakaran Hutan" class="b3-gallery-img">
+                                <div class="b3-gallery-label">KEBAKARAN HUTAN</div>
+                                <div class="b3-gallery-body">
+                                    <p class="b3-gallery-desc">Peningkatan suhu akibat perubahan iklim dapat mengeringkan vegetasi dan meningkatkan risiko kebakaran hutan serta lahan.</p>
+                                    <p class="source-note">sumber : BBC.com</p>
+                                </div>
+                            </article>
+                            <article class="b3-gallery-card">
+                                <img src="templates/bagian3/gelombang-panas.webp" alt="Gelombang Panas" class="b3-gallery-img">
+                                <div class="b3-gallery-label">GELOMBANG PANAS</div>
+                                <div class="b3-gallery-body">
+                                    <p class="b3-gallery-desc">Pemanasan global meningkatkan frekuensi dan intensitas gelombang panas yang menyebabkan suhu udara ekstrem berlangsung lebih sering dan lebih kuat.</p>
+                                    <p class="source-note">sumber : Environmental Defense Fund</p>
+                                </div>
+                            </article>
+                            <article class="b3-gallery-card">
+                                <img src="templates/bagian3/banjir.webp" alt="Banjir" class="b3-gallery-img">
+                                <div class="b3-gallery-label">BANJIR</div>
+                                <div class="b3-gallery-body">
+                                    <p class="b3-gallery-desc">Peningkatan suhu bumi dapat memperkuat proses penguapan dan meningkatkan intensitas hujan ekstrem yang berpotensi menyebabkan banjir.</p>
+                                    <p class="source-note">sumber : BBC.com</p>
+                                </div>
+                            </article>
+                        </div>
+
+                        <div class="b3-gallery-grid" data-b3-page="gallery-2" style="display:none;">
+                            <article class="b3-gallery-card">
+                                <img src="templates/bagian3/abrasi-pantai.webp" alt="Abrasi Pantai" class="b3-gallery-img">
+                                <div class="b3-gallery-label">ABRASI PANTAI</div>
+                                <div class="b3-gallery-body">
+                                    <p class="b3-gallery-desc">Kenaikan permukaan laut akibat perubahan iklim dapat mempercepat pengikisan pantai dan menyebabkan berkurangnya daratan di wilayah pesisir.</p>
+                                    <p class="source-note">sumber : greenlab.co.id</p>
+                                </div>
+                            </article>
+                            <article class="b3-gallery-card">
+                                <img src="templates/bagian3/perubahan-habitat-satwa.webp" alt="Perubahan Habitat Satwa" class="b3-gallery-img">
+                                <div class="b3-gallery-label">PERUBAHAN HABITAT SATWA</div>
+                                <div class="b3-gallery-body">
+                                    <p class="b3-gallery-desc">Mencairnya es laut akibat pemanasan global mengurangi habitat beruang kutub dan menyulitkan mereka memperoleh makanan.</p>
+                                    <p class="source-note">sumber : yiari.or.id</p>
+                                </div>
+                            </article>
+                            <article class="b3-gallery-card">
+                                <img src="templates/bagian3/kerusakan-vegetasi-hutan.webp" alt="Kerusakan Vegetasi Hutan" class="b3-gallery-img">
+                                <div class="b3-gallery-label">KERUSAKAN VEGETASI HUTAN</div>
+                                <div class="b3-gallery-body">
+                                    <p class="b3-gallery-desc">Peningkatan suhu dan kekeringan akibat perubahan iklim dapat menyebabkan kematian pohon serta penurunan kondisi ekosistem hutan.</p>
+                                    <p class="source-note">sumber : Environmental Defense Fund</p>
+                                </div>
+                            </article>
+                            <article class="b3-gallery-card">
+                                <img src="templates/bagian3/kekeringan-lahan-pertanian.webp" alt="Kekeringan Lahan Pertanian" class="b3-gallery-img">
+                                <div class="b3-gallery-label">KEKERINGAN LAHAN PERTANIAN</div>
+                                <div class="b3-gallery-body">
+                                    <p class="b3-gallery-desc">Peningkatan suhu dan perubahan ketersediaan air akibat perubahan iklim dapat menyebabkan kekeringan lahan serta menghambat pertumbuhan tanaman pertanian.</p>
+                                    <p class="source-note">sumber : Serikat Petani Indonesia</p>
+                                </div>
+                            </article>
+                        </div>
+                    </section>
+
+                    <div class="bottom-nav">
+                        <button type="button" onclick="navigateTo('b3-step2')" class="btn-nav btn-prev"><i class="fa-solid fa-arrow-left"></i><span>Sebelumnya</span></button>
+                        <button type="button" onclick="navigateTo('b3-step4')" class="btn-nav btn-next"><span>Selanjutnya</span><i class="fa-solid fa-arrow-right"></i></button>
+                    </div>
+                </main>
+            </div>
+
+            <!-- ============================================================= -->
+            <!-- PAGE: BAGIAN 3 - STEP 4 (20.jpg)                              -->
+            <!-- ============================================================= -->
+            <div id="page-b3-step4" class="subpage">
+                <section class="page-hero">
+                    <div class="page-hero-inner">
+                        <nav class="breadcrumb">
+                            <a onclick="navigateTo('home')">Beranda</a>
+                            <i class="fa-solid fa-chevron-right" style="font-size: 0.65rem;"></i>
+                            <a onclick="navigateTo('b3-step1')">Bagian 3</a>
+                            <i class="fa-solid fa-chevron-right" style="font-size: 0.65rem;"></i>
+                            <span class="current">4. Mengamati Bukti Perubahan Bumi</span>
+                        </nav>
+                        <h1 class="page-title">4. Jejak Perubahan Lingkungan Bumi</h1>
+                        <p class="page-desc">
+                            Berbagai data ilmiah menunjukkan adanya perubahan kondisi bumi dari waktu ke waktu. Melalui grafik berikut, amati perubahan permukaan laut, luas es laut Arktik, dan kandungan panas laut untuk mengenali bukti perubahan lingkungan yang berkaitan dengan pemanasan global.
+                        </p>
+                    </div>
+                </section>
+
+                <main class="content">
+                    <div class="stepper-card" data-b3-step="4"></div>
+
+                    <section class="card-box">
+                        <div class="b3-evidence-grid">
+                            <article class="b3-evidence-card">
+                                <h2 class="b3-evidence-title">Kenaikan Rata-Rata Permukaan Laut Global (1993–2025)</h2>
+                                <img src="templates/bagian3/grafik-permukaan-laut.webp" alt="Grafik Permukaan Laut" class="b3-evidence-img">
+                                <div class="b3-evidence-body">
+                                    <p class="b3-gallery-desc">Permukaan laut global terus meningkat akibat mencairnya es daratan dan pemuaian air laut seiring meningkatnya suhu bumi.</p>
+                                    <p class="source-note">sumber : NASA Sea Level Change (2025).</p>
+                                </div>
+                            </article>
+                            <article class="b3-evidence-card">
+                                <h2 class="b3-evidence-title">Perubahan Luas Minimum Es Laut Arktik (1979–2024)</h2>
+                                <img src="templates/bagian3/grafik-es-laut-arktik.webp" alt="Grafik Es Laut Arktik" class="b3-evidence-img">
+                                <div class="b3-evidence-body">
+                                    <p class="b3-gallery-desc">Luas minimum es laut Arktik terus berkurang seiring meningkatnya suhu bumi akibat pemanasan global.</p>
+                                    <p class="source-note">sumber : NASA Scientific Visualization Studio (2024).</p>
+                                </div>
+                            </article>
+                            <article class="b3-evidence-card">
+                                <h2 class="b3-evidence-title">Peningkatan Kandungan Panas Laut Global (1955–2022)</h2>
+                                <img src="templates/bagian3/grafik-kandungan-panas-laut.webp" alt="Grafik Kandungan Panas Laut" class="b3-evidence-img">
+                                <div class="b3-evidence-body">
+                                    <p class="b3-gallery-desc">Kandungan panas laut terus meningkat karena lautan menyerap sebagian besar kelebihan panas akibat pemanasan global.</p>
+                                    <p class="source-note">sumber : NASA – Ocean Warming.</p>
+                                </div>
+                            </article>
+                        </div>
+                    </section>
+
+                    <div class="bottom-nav">
+                        <button type="button" onclick="navigateTo('b3-step3')" class="btn-nav btn-prev"><i class="fa-solid fa-arrow-left"></i><span>Sebelumnya</span></button>
+                        <button type="button" onclick="finishBagian3()" class="btn-nav btn-next"><span>Selesai &amp; Simpan</span><i class="fa-solid fa-circle-check"></i></button>
+                    </div>
+                </main>
+            </div>
+
+
         </div>
     </div>
 
@@ -4830,9 +5350,13 @@
 
             const navB2 = document.getElementById('nav-bagian2');
             if (navB2) navB2.classList.remove('active');
+            const navB3 = document.getElementById('nav-bagian3');
+            if (navB3) navB3.classList.remove('active');
 
             if (pageId === 'home') {
                 document.getElementById('nav-home').classList.add('active');
+            } else if (pageId.startsWith('b3-step')) {
+                if (navB3) navB3.classList.add('active');
             } else if (pageId.startsWith('b2-step')) {
                 if (navB2) navB2.classList.add('active');
             } else if (pageId.startsWith('step')) {
@@ -5170,6 +5694,50 @@
             });
         })();
 
+
+        const B3_STEPS = [
+            { n: 1, label: 'Mengamati Perubahan<br>Lingkungan' },
+            { n: 2, label: 'Menelusuri Bukti<br>Perubahan Lingkungan' },
+            { n: 3, label: 'Menjelajahi Dampak<br>Pemanasan Global' },
+            { n: 4, label: 'Mengamati Bukti<br>Perubahan Bumi' }
+        ];
+
+        function initB3Steppers() {
+            document.querySelectorAll('.stepper-card[data-b3-step]').forEach(card => {
+                const active = Number(card.getAttribute('data-b3-step'));
+                card.innerHTML = B3_STEPS.map((s, idx) => {
+                    const cls = s.n === active ? 'step-item active' : 'step-item';
+                    const line = idx < B3_STEPS.length - 1 ? '<div class="step-line"></div>' : '';
+                    return `<a onclick="navigateTo('b3-step${s.n}')" class="${cls}"><span class="step-badge">${s.n}</span><span class="step-label">${s.label}</span></a>${line}`;
+                }).join('');
+            });
+        }
+
+        function switchB3Pager(group, page, btnEl) {
+            document.querySelectorAll(`.b3-pager-btn[data-b3-group="${group}"]`)
+                .forEach(btn => btn.classList.remove('active'));
+            if (btnEl) btnEl.classList.add('active');
+
+            document.querySelectorAll(`[data-b3-page^="${group}-"]`)
+                .forEach(el => { el.style.display = 'none'; });
+            const target = document.querySelector(`[data-b3-page="${group}-${page}"]`);
+            if (target) target.style.display = '';
+        }
+
+        function finishBagian3() {
+            const circles = document.querySelectorAll('#progres-section .step-circle');
+            if (circles[2]) circles[2].classList.add('completed');
+            const fill = document.getElementById('homeProgressFill');
+            const txt = document.getElementById('homeProgressText');
+            if (fill) fill.style.width = '75%';
+            if (txt) txt.textContent = '75%';
+            showToast('Hebat! Materi Bagian 3 berhasil diselesaikan.');
+            navigateTo('home');
+        }
+
+        document.addEventListener('DOMContentLoaded', () => {
+            initB3Steppers();
+        });
     </script>
 
 </body>
