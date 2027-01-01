@@ -659,7 +659,8 @@
         .module-img {
             width: 100%;
             height: 120px;
-            object-fit: contain;
+            object-fit: cover;
+            object-position: center;
             border-radius: 12px;
             margin-bottom: 14px;
             background-color: #ffffff;
@@ -2755,6 +2756,636 @@
         }
 
 
+        /* ================= BAGIAN 4 STYLES ================= */
+        .b4-main-grid {
+            display: grid;
+            grid-template-columns: 1.45fr 0.72fr;
+            gap: 20px;
+            align-items: start;
+        }
+        .b4-main-grid-wide {
+            display: grid;
+            grid-template-columns: 1.35fr 0.75fr;
+            gap: 20px;
+            align-items: start;
+        }
+        .b4-section-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            background: #165a9e;
+            color: #ffffff;
+            font-family: 'Playfair Display', serif;
+            font-size: 1.02rem;
+            font-weight: 700;
+            padding: 8px 20px;
+            border-radius: 999px;
+            margin-bottom: 16px;
+        }
+        .b4-section-pill.green {
+            background: #2f6f3e;
+        }
+        .b4-section-pill .pill-icon {
+            width: 28px;
+            height: 28px;
+            border-radius: 50%;
+            background: rgba(255,255,255,0.2);
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.85rem;
+        }
+
+        /* Side Cards (Ayo Berpikir, Sekilas Fakta, Fakta Menarik, Kasus) */
+        .b4-side-stack {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+        .b4-side-card {
+            background: #ffffff;
+            border: 1.5px solid #93c5fd;
+            border-radius: 18px;
+            padding: 16px;
+            box-shadow: 0 4px 16px rgba(15, 23, 42, 0.05);
+        }
+        .b4-side-header {
+            background: #165a9e;
+            color: #ffffff;
+            font-family: 'Playfair Display', serif;
+            font-size: 0.92rem;
+            font-weight: 700;
+            padding: 7px 14px;
+            border-radius: 999px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 12px;
+        }
+        .b4-side-question {
+            font-family: 'Playfair Display', serif;
+            font-size: 0.84rem;
+            font-weight: 700;
+            color: #0b2e59;
+            line-height: 1.45;
+            margin-bottom: 10px;
+        }
+        .b4-btn-submit {
+            margin-top: 10px;
+            width: 100%;
+            border: none;
+            border-radius: 999px;
+            background: #1673b8;
+            color: #ffffff;
+            font-family: inherit;
+            font-size: 0.82rem;
+            font-weight: 700;
+            padding: 9px 16px;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            transition: all 0.2s ease;
+        }
+        .b4-btn-submit:hover {
+            background: #125d96;
+        }
+        .b4-btn-submit.saved {
+            background: #16a34a;
+        }
+        .b4-saved-note {
+            display: none;
+            margin-top: 8px;
+            font-size: 0.74rem;
+            color: #15803d;
+            font-weight: 600;
+            text-align: center;
+        }
+        .b4-saved-note.show {
+            display: block;
+        }
+
+        /* Step 1: Cycle Diagram Grid */
+        .b4-cycle-grid {
+            display: grid;
+            grid-template-columns: 1fr 140px 1fr;
+            gap: 14px;
+            align-items: center;
+            margin-bottom: 18px;
+        }
+        .b4-cycle-item {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            background: #f8fafc;
+            border: 1.5px solid #e2e8f0;
+            border-radius: 16px;
+            padding: 12px;
+        }
+        .b4-cycle-item img {
+            width: 78px;
+            height: 78px;
+            border-radius: 50%;
+            object-fit: cover;
+            flex-shrink: 0;
+            border: 2px solid #bae6fd;
+            background: #cbd5e1;
+        }
+        .b4-cycle-item h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 0.96rem;
+            color: #0b2e59;
+            margin-bottom: 4px;
+        }
+        .b4-cycle-item p {
+            font-size: 0.76rem;
+            color: #334155;
+            line-height: 1.4;
+        }
+        .b4-globe-center {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            grid-row: 1 / span 2;
+            grid-column: 2;
+        }
+        .b4-globe-center img {
+            width: 132px;
+            height: 132px;
+            border-radius: 50%;
+            object-fit: cover;
+            box-shadow: 0 8px 20px rgba(22, 115, 184, 0.22);
+            border: 3px solid #e0f2fe;
+        }
+        .b4-fact-strip {
+            background: #e8f4fc;
+            border: 1.5px solid #93c5fd;
+            border-radius: 14px;
+            padding: 12px 16px;
+            display: flex;
+            align-items: center;
+            gap: 14px;
+        }
+        .b4-fact-strip-badge {
+            background: #165a9e;
+            color: #ffffff;
+            font-family: 'Playfair Display', serif;
+            font-size: 0.78rem;
+            font-weight: 700;
+            padding: 6px 12px;
+            border-radius: 999px;
+            white-space: nowrap;
+            flex-shrink: 0;
+        }
+        .b4-fact-strip p {
+            font-size: 0.78rem;
+            color: #1e293b;
+            line-height: 1.48;
+        }
+
+        /* Step 2: Mitigasi 2x2 Grid */
+        .b4-mitigasi-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 14px;
+        }
+        .b4-mitigasi-card {
+            background: #f8fafc;
+            border: 1.5px solid #cbd5e1;
+            border-radius: 16px;
+            padding: 14px;
+            display: flex;
+            gap: 12px;
+            align-items: center;
+        }
+        .b4-mitigasi-card img {
+            width: 88px;
+            height: 88px;
+            object-fit: contain;
+            padding: 6px;
+            border-radius: 12px;
+            flex-shrink: 0;
+            background: #ffffff;
+            border: 1px solid #e2e8f0;
+        }
+        .b4-mitigasi-card h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 0.88rem;
+            color: #0b2e59;
+            margin-bottom: 5px;
+        }
+        .b4-mitigasi-card p {
+            font-size: 0.74rem;
+            color: #334155;
+            line-height: 1.45;
+        }
+
+        /* Toggle Bar for Step 3 & Step 4 */
+        .b4-toggle-bar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            flex-wrap: wrap;
+            margin-bottom: 16px;
+        }
+        .b4-toggle-pills {
+            display: inline-flex;
+            background: #f1f5f9;
+            padding: 4px;
+            border-radius: 999px;
+            border: 1px solid #cbd5e1;
+            gap: 4px;
+        }
+        .b4-toggle-btn {
+            border: none;
+            background: transparent;
+            color: #334155;
+            font-family: inherit;
+            font-size: 0.78rem;
+            font-weight: 700;
+            padding: 7px 15px;
+            border-radius: 999px;
+            cursor: pointer;
+            transition: all 0.18s ease;
+        }
+        .b4-toggle-btn.active {
+            background: #1673b8;
+            color: #ffffff;
+            box-shadow: 0 3px 10px rgba(22, 115, 184, 0.24);
+        }
+
+        /* Step 3: Adaptasi 2x2 Grid */
+        .b4-adaptasi-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 14px;
+        }
+        .b4-adaptasi-card {
+            border: 1.5px solid #93c5fd;
+            border-radius: 16px;
+            overflow: hidden;
+            background: #ffffff;
+        }
+        .b4-adaptasi-label {
+            background: #165a9e;
+            color: #ffffff;
+            font-family: 'Playfair Display', serif;
+            font-size: 0.84rem;
+            font-weight: 700;
+            text-align: center;
+            padding: 7px 10px;
+        }
+        .b4-adaptasi-card img {
+            width: 100%;
+            height: 138px;
+            object-fit: cover;
+            display: block;
+            background: #cbd5e1;
+        }
+        .b4-adaptasi-text-card {
+            border: 1.5px solid #93c5fd;
+            border-radius: 16px;
+            padding: 14px 16px;
+            background: #f8fafc;
+        }
+        .b4-adaptasi-text-card h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 0.86rem;
+            color: #165a9e;
+            margin-bottom: 6px;
+        }
+        .b4-adaptasi-text-card p,
+        .b4-adaptasi-text-card li {
+            font-size: 0.76rem;
+            color: #1e293b;
+            line-height: 1.48;
+        }
+        .b4-adaptasi-text-card ul {
+            padding-left: 16px;
+            margin-top: 6px;
+        }
+
+        /* Step 4: Memahami Kebutuhan (3 Columns) */
+        .b4-need-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 14px;
+        }
+        .b4-need-card {
+            border: 1.5px solid #93c5fd;
+            border-radius: 16px;
+            overflow: hidden;
+            background: #ffffff;
+            display: flex;
+            flex-direction: column;
+        }
+        .b4-need-header {
+            background: #165a9e;
+            color: #ffffff;
+            font-family: 'Playfair Display', serif;
+            font-size: 0.84rem;
+            font-weight: 700;
+            text-align: center;
+            padding: 9px 8px;
+            line-height: 1.25;
+            min-height: 54px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .b4-need-card img {
+            width: 100%;
+            height: 220px;
+            flex: 1;
+            object-fit: cover;
+            object-position: center;
+            display: block;
+            background: #cbd5e1;
+        }
+        .b4-need-body {
+            padding: 12px 14px;
+            font-size: 0.75rem;
+            color: #1e293b;
+            line-height: 1.46;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+        /* Per-card click-to-toggle (Step 3 & Step 4) */
+        .b4-toggle-card {
+            cursor: pointer;
+            position: relative;
+            transition: transform 0.16s ease, box-shadow 0.16s ease;
+            display: grid;
+            grid-template-rows: auto 1fr;
+        }
+        .b4-toggle-card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(15, 23, 42, 0.1);
+        }
+        .b4-toggle-card:focus-visible {
+            outline: 3px solid #38bdf8;
+            outline-offset: 2px;
+        }
+        .b4-toggle-card .b4-card-front,
+        .b4-toggle-card .b4-card-back {
+            grid-area: 2 / 1;
+            display: flex;
+            flex-direction: column;
+        }
+        .b4-toggle-card .b4-card-front img {
+            flex: 1;
+            height: 100%;
+            min-height: 220px;
+            object-fit: cover;
+        }
+        .b4-toggle-card .b4-card-back {
+            visibility: hidden;
+            opacity: 0;
+            pointer-events: none;
+            padding: 14px;
+            font-size: 0.75rem;
+            color: #334155;
+            line-height: 1.5;
+            gap: 8px;
+            background: #ffffff;
+            transition: opacity 0.18s ease;
+        }
+        .b4-toggle-card .b4-card-back ul {
+            padding-left: 16px;
+            margin-top: 6px;
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+        }
+        .b4-toggle-card.is-open .b4-card-front {
+            visibility: hidden;
+            opacity: 0;
+            pointer-events: none;
+        }
+        .b4-toggle-card.is-open .b4-card-back {
+            visibility: visible;
+            opacity: 1;
+            pointer-events: auto;
+        }
+        .b4-card-hint {
+            background: #f1f5f9;
+            color: #475569;
+            font-size: 0.68rem;
+            font-weight: 600;
+            text-align: center;
+            padding: 6px 10px;
+            border-top: 1px solid #e2e8f0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 5px;
+        }
+        .b4-need-sub {
+            font-family: 'Playfair Display', serif;
+            font-size: 0.74rem;
+            font-weight: 700;
+            color: #165a9e;
+            text-transform: uppercase;
+            text-align: center;
+            background: #e0f2fe;
+            border-radius: 6px;
+            padding: 4px 8px;
+        }
+        .b4-need-body ul {
+            padding-left: 16px;
+        }
+        .b4-quiz-option {
+            display: flex;
+            align-items: flex-start;
+            gap: 8px;
+            padding: 8px 10px;
+            border: 1.5px solid #cbd5e1;
+            border-radius: 10px;
+            background: #f8fafc;
+            font-size: 0.75rem;
+            color: #1e293b;
+            line-height: 1.38;
+            cursor: pointer;
+            margin-bottom: 7px;
+            transition: all 0.15s ease;
+        }
+        .b4-quiz-option input {
+            margin-top: 2px;
+            accent-color: #1673b8;
+        }
+        .b4-quiz-option.selected {
+            border-color: #1673b8;
+            background: #eff6ff;
+        }
+        .b4-case-pill {
+            background: #e0f2fe;
+            border-radius: 10px;
+            padding: 10px 12px;
+            font-size: 0.76rem;
+            color: #0f172a;
+            line-height: 1.45;
+            margin-bottom: 10px;
+        }
+
+        /* Step 5: Menilai Kualitas Upaya (3 Pillars) */
+        .b4-eval-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 18px;
+        }
+        .b4-eval-card {
+            border-radius: 18px;
+            padding: 18px;
+            border: 1.5px solid #cbd5e1;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+        .b4-eval-card.green { background: #f2f9f2; border-color: #86efac; }
+        .b4-eval-card.blue { background: #f0f8ff; border-color: #93c5fd; }
+        .b4-eval-card.purple { background: #f6f2fb; border-color: #d8b4fe; }
+        .b4-eval-head {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .b4-eval-num {
+            width: 34px;
+            height: 34px;
+            border-radius: 50%;
+            color: #ffffff;
+            font-weight: 700;
+            font-size: 0.95rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+        .b4-eval-card.green .b4-eval-num { background: #2f7d32; }
+        .b4-eval-card.blue .b4-eval-num { background: #1673b8; }
+        .b4-eval-card.purple .b4-eval-num { background: #6a4c93; }
+        .b4-eval-head h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 0.98rem;
+            color: #0f172a;
+        }
+        .b4-eval-desc {
+            font-size: 0.8rem;
+            color: #1e293b;
+            line-height: 1.48;
+            font-style: italic;
+        }
+        .b4-eval-sub {
+            font-family: 'Playfair Display', serif;
+            font-size: 0.82rem;
+            font-weight: 700;
+            color: #0b2e59;
+            margin-bottom: 4px;
+        }
+        .b4-eval-list {
+            padding-left: 18px;
+            font-size: 0.78rem;
+            color: #334155;
+            line-height: 1.5;
+        }
+
+        /* Step 6: Co-benefits & Trade-offs */
+        .b4-s6-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+        .b4-s6-card {
+            border-radius: 18px;
+            padding: 20px;
+            border: 1.5px solid #cbd5e1;
+            background: #ffffff;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+        .b4-s6-card p {
+            font-size: 0.83rem;
+            color: #1e293b;
+            line-height: 1.55;
+        }
+        .b4-example-pill {
+            background: #e0f2fe;
+            color: #0b2e59;
+            font-family: 'Playfair Display', serif;
+            font-size: 0.88rem;
+            font-weight: 700;
+            padding: 7px 14px;
+            border-radius: 999px;
+            text-align: center;
+        }
+        .b4-tradeoff-split {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 12px;
+        }
+        .b4-tradeoff-box {
+            border-radius: 12px;
+            padding: 12px 14px;
+            font-size: 0.77rem;
+            line-height: 1.48;
+        }
+        .b4-tradeoff-box.good {
+            background: #eef7ef;
+            border: 1px solid #86efac;
+        }
+        .b4-tradeoff-box.warn {
+            background: #fff7ed;
+            border: 1px solid #fdba74;
+        }
+        .b4-tradeoff-box h4 {
+            font-family: 'Playfair Display', serif;
+            font-size: 0.82rem;
+            margin-bottom: 6px;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+        .b4-tradeoff-box.good h4 { color: #166534; }
+        .b4-tradeoff-box.warn h4 { color: #9a3412; }
+        .b4-tradeoff-box ul {
+            padding-left: 16px;
+            color: #334155;
+        }
+
+        @media (max-width: 1150px) {
+            .b4-main-grid,
+            .b4-main-grid-wide,
+            .b4-eval-grid,
+            .b4-s6-grid {
+                grid-template-columns: 1fr;
+            }
+            .b4-need-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+        @media (max-width: 820px) {
+            .b4-cycle-grid,
+            .b4-mitigasi-grid,
+            .b4-adaptasi-grid,
+            .b4-need-grid,
+            .b4-tradeoff-split {
+                grid-template-columns: 1fr;
+            }
+            .b4-globe-center {
+                grid-row: auto;
+                grid-column: auto;
+            }
+            .b4-fact-strip {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+        }
+
+
         /* ================= FOOTER NAVIGATION ================= */
         .bottom-nav {
             display: flex;
@@ -3078,7 +3709,7 @@
                     </div>
                 </a>
 
-                <a onclick="showToast('Materi Bagian 4 akan segera tersedia!')" class="nav-item">
+                <a onclick="navigateTo('b4-step1')" class="nav-item" id="nav-bagian4">
                     <img src="templates/ui/icon-b4.webp" alt="Bagian 4" class="nav-thumb">
                     <div class="nav-text">
                         <span class="nav-title">Bagian 4</span>
@@ -3217,7 +3848,7 @@
                                     </div>
                                     <p class="module-desc">Mempelajari upaya menghadapi pemanasan global melalui mitigasi, adaptasi, dan solusi di lingkungan sekitar.</p>
                                 </div>
-                                <button type="button" onclick="showToast('Materi Bagian 4 akan segera tersedia!')" class="btn-module">
+                                <button type="button" onclick="navigateTo('b4-step1')" class="btn-module">
                                     <span>Mulai Belajar</span>
                                     <i class="fa-solid fa-arrow-right"></i>
                                 </button>
@@ -5273,6 +5904,576 @@
                 </main>
             </div>
 
+            <!-- ============================================================= -->
+            <!-- PAGE: BAGIAN 4 - STEP 1 (21.jpg)                              -->
+            <!-- ============================================================= -->
+            <div id="page-b4-step1" class="subpage">
+                <section class="page-hero">
+                    <div class="page-hero-inner">
+                        <nav class="breadcrumb">
+                            <a onclick="navigateTo('home')">Beranda</a>
+                            <i class="fa-solid fa-chevron-right" style="font-size: 0.65rem;"></i>
+                            <a onclick="navigateTo('b4-step1')">Bagian 4</a>
+                            <i class="fa-solid fa-chevron-right" style="font-size: 0.65rem;"></i>
+                            <span class="current">1. Perubahan Lingkungan dan Kehidupan</span>
+                        </nav>
+                        <h1 class="page-title">1. Menghadapi Dampak Pemanasan Global</h1>
+                        <p class="page-desc">
+                            Pemanasan global menyebabkan perubahan pada sistem alam yang dapat memengaruhi kehidupan manusia dan makhluk hidup lainnya. Perubahan tersebut berkaitan dengan ketersediaan air dan pangan, kesehatan, kondisi permukiman, serta keseimbangan ekosistem. Memahami keterkaitan ini membantu kita melihat mengapa dampak pemanasan global perlu mendapat perhatian.
+                        </p>
+                    </div>
+                </section>
+
+                <main class="content">
+                    <div class="stepper-card" data-b4-step="1"></div>
+
+                    <div class="b4-main-grid">
+                        <section class="card-box">
+                            <div class="card-header center-align">
+                                <div class="card-icon icon-blue"><i class="fa-solid fa-arrows-rotate"></i></div>
+                                <h2 class="card-title">Perubahan Lingkungan dan Kehidupan</h2>
+                            </div>
+
+                            <div class="b4-cycle-grid">
+                                <div class="b4-cycle-item">
+                                    <img src="templates/bagian4/air-pangan.webp" alt="Air dan Pangan">
+                                    <div>
+                                        <h3>Air &amp; Pangan</h3>
+                                        <p>Perubahan pola hujan dan suhu dapat memengaruhi ketersediaan air serta hasil pertanian.</p>
+                                    </div>
+                                </div>
+
+                                <div class="b4-globe-center">
+                                    <img src="templates/bagian4/bumi.webp" alt="Planet Bumi">
+                                </div>
+
+                                <div class="b4-cycle-item">
+                                    <img src="templates/bagian4/kesehatan.webp" alt="Kesehatan">
+                                    <div>
+                                        <h3>Kesehatan</h3>
+                                        <p>Suhu ekstrem dan kondisi lingkungan dapat meningkatkan risiko gangguan kesehatan.</p>
+                                    </div>
+                                </div>
+
+                                <div class="b4-cycle-item">
+                                    <img src="templates/bagian4/pemukiman.webp" alt="Permukiman">
+                                    <div>
+                                        <h3>Permukiman</h3>
+                                        <p>Hujan ekstrem dan kenaikan muka laut dapat meningkatkan risiko banjir di sejumlah wilayah.</p>
+                                    </div>
+                                </div>
+
+                                <div class="b4-cycle-item">
+                                    <img src="templates/bagian4/ekosistem.webp" alt="Ekosistem">
+                                    <div>
+                                        <h3>Ekosistem</h3>
+                                        <p>Perubahan suhu dan kondisi perairan dapat mengganggu habitat serta keanekaragaman hayati.</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="b4-fact-strip">
+                                <span class="b4-fact-strip-badge"><i class="fa-solid fa-lightbulb"></i> Tahukah Kamu?</span>
+                                <p>
+                                    Menurut laporan IPCC (2023), suhu rata-rata bumi pada periode 2011–2020 telah meningkat sekitar 1,1°C dibandingkan dengan suhu bumi sebelum berkembangnya industri modern. Peningkatan suhu ini berkaitan dengan perubahan iklim yang dapat menyebabkan cuaca ekstrem, kenaikan permukaan laut, dan gangguan terhadap hasil pertanian di berbagai wilayah.
+                                </p>
+                            </div>
+                        </section>
+
+                        <aside class="b4-side-stack">
+                            <section class="b4-side-card">
+                                <div class="b4-side-header"><i class="fa-solid fa-circle-question"></i> Ayo Berpikir!</div>
+                                <p class="b4-side-question">Apakah perubahan kondisi lingkungan dapat mengganggu kegiatan sehari-harimu? Berikan contohnya!</p>
+                                <textarea id="b4_s1_q" class="answer-input" rows="5" placeholder="Tulis jawabanmu di sini..."></textarea>
+                                <button type="button" class="b4-btn-submit" onclick="saveB4Answer('b4_s1_q', 'b4_s1_note', this)">
+                                    <i class="fa-solid fa-paper-plane"></i><span>Kirim Jawaban</span>
+                                </button>
+                                <p id="b4_s1_note" class="b4-saved-note">Jawaban tersimpan di perangkat ini.</p>
+                            </section>
+                        </aside>
+                    </div>
+
+                    <div class="bottom-nav">
+                        <button type="button" onclick="navigateTo('home')" class="btn-nav btn-prev"><i class="fa-solid fa-arrow-left"></i><span>Sebelumnya</span></button>
+                        <button type="button" onclick="navigateTo('b4-step2')" class="btn-nav btn-next"><span>Selanjutnya</span><i class="fa-solid fa-arrow-right"></i></button>
+                    </div>
+                </main>
+            </div>
+
+            <!-- ============================================================= -->
+            <!-- PAGE: BAGIAN 4 - STEP 2 (22.jpg)                              -->
+            <!-- ============================================================= -->
+            <div id="page-b4-step2" class="subpage">
+                <section class="page-hero">
+                    <div class="page-hero-inner">
+                        <nav class="breadcrumb">
+                            <a onclick="navigateTo('home')">Beranda</a>
+                            <i class="fa-solid fa-chevron-right" style="font-size: 0.65rem;"></i>
+                            <a onclick="navigateTo('b4-step1')">Bagian 4</a>
+                            <i class="fa-solid fa-chevron-right" style="font-size: 0.65rem;"></i>
+                            <span class="current">2. Mitigasi Pemanasan Global</span>
+                        </nav>
+                        <h1 class="page-title">2. Mengenal Mitigasi Pemanasan Global</h1>
+                        <p class="page-desc">
+                            Mitigasi pemanasan global adalah upaya untuk membatasi pemanasan global dengan mengurangi emisi gas rumah kaca dari kegiatan manusia dan/atau meningkatkan penyerapan karbon dari atmosfer. Upaya ini dapat dilakukan melalui penggunaan energi terbarukan, penghematan energi, transportasi rendah emisi, perlindungan hutan, dan pengelolaan sampah.
+                        </p>
+                    </div>
+                </section>
+
+                <main class="content">
+                    <div class="stepper-card" data-b4-step="2"></div>
+
+                    <div class="b4-main-grid">
+                        <section class="card-box">
+                            <div class="b4-section-pill"><span class="pill-icon"><i class="fa-solid fa-leaf"></i></span> Contoh Upaya Mitigasi</div>
+
+                            <div class="b4-mitigasi-grid">
+                                <article class="b4-mitigasi-card">
+                                    <img src="templates/bagian4/energi.webp" alt="Energi Terbarukan">
+                                    <div>
+                                        <h3>ENERGI :</h3>
+                                        <p>Menggunakan energi terbarukan, seperti tenaga surya dan angin, untuk mengurangi ketergantungan pada bahan bakar fosil. Selain itu, menghemat penggunaan listrik dapat membantu mengurangi emisi gas rumah kaca dari sektor energi.</p>
+                                    </div>
+                                </article>
+                                <article class="b4-mitigasi-card">
+                                    <img src="templates/bagian4/kendaraan.webp" alt="Transportasi">
+                                    <div>
+                                        <h3>TRANSPORTASI :</h3>
+                                        <p>Menggunakan transportasi umum, bersepeda, atau berjalan kaki untuk mengurangi penggunaan kendaraan pribadi. Cara ini dapat membantu menekan konsumsi bahan bakar dan emisi dari sektor transportasi.</p>
+                                    </div>
+                                </article>
+                                <article class="b4-mitigasi-card">
+                                    <img src="templates/bagian4/kehutanan.webp" alt="Kehutanan">
+                                    <div>
+                                        <h3>KEHUTANAN :</h3>
+                                        <p>Melindungi hutan dan melakukan penanaman kembali pohon. Pohon menyerap karbon dioksida melalui fotosintesis sehingga membantu mengurangi jumlah karbon dioksida di atmosfer.</p>
+                                    </div>
+                                </article>
+                                <article class="b4-mitigasi-card">
+                                    <img src="templates/bagian4/sampah.webp" alt="Pengelolaan Sampah">
+                                    <div>
+                                        <h3>PENGELOLAAN SAMPAH :</h3>
+                                        <p>Mengurangi sampah, menggunakan kembali barang, dan mendaur ulang bahan yang masih dapat dimanfaatkan. Pengolahan sampah organik juga dapat membantu mengurangi emisi gas metana dari tempat pembuangan sampah.</p>
+                                    </div>
+                                </article>
+                            </div>
+                        </section>
+
+                        <aside class="b4-side-stack">
+                            <section class="b4-side-card">
+                                <div class="b4-side-header"><i class="fa-solid fa-circle-question"></i> Ayo Berpikir!</div>
+                                <p class="b4-side-question">Apakah perubahan kondisi lingkungan dapat mengganggu kegiatan sehari-harimu? Berikan contohnya!</p>
+                                <textarea id="b4_s2_q" class="answer-input" rows="4" placeholder="Tulis jawabanmu di sini..."></textarea>
+                                <button type="button" class="b4-btn-submit" onclick="saveB4Answer('b4_s2_q', 'b4_s2_note', this)">
+                                    <i class="fa-solid fa-paper-plane"></i><span>Kirim Jawaban</span>
+                                </button>
+                                <p id="b4_s2_note" class="b4-saved-note">Jawaban tersimpan di perangkat ini.</p>
+                            </section>
+
+                            <section class="b4-side-card">
+                                <div class="b4-side-header"><i class="fa-solid fa-bolt"></i> Sekilas Fakta</div>
+                                <p style="font-size:0.78rem; color:#1e293b; line-height:1.48;">
+                                    Pohon yang sedang tumbuh dapat menyerap karbon dioksida (CO<sub>2</sub>) dari atmosfer. Karbon tersebut kemudian disimpan dalam batang, akar, daun, dan tanah. Oleh karena itu, penanaman kembali hutan yang mengalami kerusakan dapat membantu mengurangi jumlah CO<sub>2</sub> di atmosfer.
+                                </p>
+                                <p class="source-note" style="text-align:right;">Sumber : Fawzy et al., 2020</p>
+                            </section>
+                        </aside>
+                    </div>
+
+                    <div class="bottom-nav">
+                        <button type="button" onclick="navigateTo('b4-step1')" class="btn-nav btn-prev"><i class="fa-solid fa-arrow-left"></i><span>Sebelumnya</span></button>
+                        <button type="button" onclick="navigateTo('b4-step3')" class="btn-nav btn-next"><span>Selanjutnya</span><i class="fa-solid fa-arrow-right"></i></button>
+                    </div>
+                </main>
+            </div>
+
+            <!-- ============================================================= -->
+            <!-- PAGE: BAGIAN 4 - STEP 3 (23.jpg & 24.jpg - Toggle View)       -->
+            <!-- ============================================================= -->
+            <div id="page-b4-step3" class="subpage">
+                <section class="page-hero">
+                    <div class="page-hero-inner">
+                        <nav class="breadcrumb">
+                            <a onclick="navigateTo('home')">Beranda</a>
+                            <i class="fa-solid fa-chevron-right" style="font-size: 0.65rem;"></i>
+                            <a onclick="navigateTo('b4-step1')">Bagian 4</a>
+                            <i class="fa-solid fa-chevron-right" style="font-size: 0.65rem;"></i>
+                            <span class="current">3. Adaptasi terhadap Dampak</span>
+                        </nav>
+                        <h1 class="page-title">3. Mengenal Adaptasi terhadap Dampak Pemanasan Global</h1>
+                        <p class="page-desc">
+                            Adaptasi terhadap perubahan iklim merupakan proses penyesuaian terhadap kondisi iklim yang telah terjadi maupun yang diperkirakan akan terjadi. Penyesuaian ini dilakukan untuk mengurangi dampak negatif yang mungkin ditimbulkan serta memanfaatkan peluang positif yang muncul akibat perubahan iklim.
+                        </p>
+                    </div>
+                </section>
+
+                <main class="content">
+                    <div class="stepper-card" data-b4-step="3"></div>
+
+                    <div class="b4-main-grid">
+                        <section class="card-box">
+                            <div class="b4-toggle-bar">
+                                <div class="b4-section-pill" style="margin-bottom:0;"><span class="pill-icon"><i class="fa-solid fa-seedling"></i></span> Contoh Upaya Adaptasi</div>
+                                <button type="button" class="b4-toggle-btn" onclick="toggleAllB4Cards('adaptasi', this)">Buka Semua</button>
+                            </div>
+
+                            <div class="b4-adaptasi-grid" data-b4-grid="adaptasi">
+                                <article class="b4-adaptasi-card b4-toggle-card" role="button" tabindex="0" aria-expanded="false" onclick="toggleB4Card(this)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();toggleB4Card(this);}">
+                                    <div class="b4-adaptasi-label">PERTANIAN</div>
+                                    <div class="b4-card-front">
+                                        <img src="templates/bagian4/adaptasi-pertanian.webp" alt="Adaptasi Pertanian">
+                                        <div class="b4-card-hint"><i class="fa-regular fa-hand-pointer"></i> Klik untuk penjelasan</div>
+                                    </div>
+                                    <div class="b4-card-back">
+                                        <p>Perubahan pola hujan dan meningkatnya suhu dapat memengaruhi pertumbuhan tanaman. Petani dapat melakukan penyesuaian, seperti:</p>
+                                        <ul>
+                                            <li>Menggunakan varietas tanaman yang tahan terhadap kekeringan.</li>
+                                            <li>Menyesuaikan waktu tanam dengan kondisi iklim.</li>
+                                            <li>Mengatur penggunaan air untuk irigasi.</li>
+                                        </ul>
+                                        <div class="b4-card-hint" style="margin:auto -14px -14px;"><i class="fa-regular fa-image"></i> Klik untuk lihat gambar</div>
+                                    </div>
+                                </article>
+                                <article class="b4-adaptasi-card b4-toggle-card" role="button" tabindex="0" aria-expanded="false" onclick="toggleB4Card(this)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();toggleB4Card(this);}">
+                                    <div class="b4-adaptasi-label">SUMBER DAYA AIR</div>
+                                    <div class="b4-card-front">
+                                        <img src="templates/bagian4/adaptasi-sumber-daya-air.webp" alt="Adaptasi Sumber Daya Air">
+                                        <div class="b4-card-hint"><i class="fa-regular fa-hand-pointer"></i> Klik untuk penjelasan</div>
+                                    </div>
+                                    <div class="b4-card-back">
+                                        <p>Perubahan pola hujan dapat meningkatkan risiko kekeringan maupun banjir di beberapa wilayah. Upaya adaptasi yang dapat dilakukan antara lain:</p>
+                                        <ul>
+                                            <li>Menampung air hujan untuk digunakan saat musim kemarau.</li>
+                                            <li>Membuat waduk atau tempat penyimpanan air.</li>
+                                            <li>Menghemat penggunaan air dan menjaga daerah resapan.</li>
+                                        </ul>
+                                        <div class="b4-card-hint" style="margin:auto -14px -14px;"><i class="fa-regular fa-image"></i> Klik untuk lihat gambar</div>
+                                    </div>
+                                </article>
+                                <article class="b4-adaptasi-card b4-toggle-card" role="button" tabindex="0" aria-expanded="false" onclick="toggleB4Card(this)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();toggleB4Card(this);}">
+                                    <div class="b4-adaptasi-label">KESEHATAN</div>
+                                    <div class="b4-card-front">
+                                        <img src="templates/bagian4/adaptasi-kesehatan.webp" alt="Adaptasi Kesehatan">
+                                        <div class="b4-card-hint"><i class="fa-regular fa-hand-pointer"></i> Klik untuk penjelasan</div>
+                                    </div>
+                                    <div class="b4-card-back">
+                                        <p>Suhu yang sangat tinggi dapat meningkatkan risiko gangguan kesehatan, seperti kelelahan akibat panas dan dehidrasi. Beberapa tindakan perlindungan yang dapat dilakukan adalah:</p>
+                                        <ul>
+                                            <li>Memenuhi kebutuhan air minum.</li>
+                                            <li>Mengurangi aktivitas berat saat cuaca sangat panas.</li>
+                                            <li>Berteduh atau beristirahat di tempat yang sejuk.</li>
+                                            <li>Memperhatikan informasi peringatan cuaca ekstrem.</li>
+                                        </ul>
+                                        <div class="b4-card-hint" style="margin:auto -14px -14px;"><i class="fa-regular fa-image"></i> Klik untuk lihat gambar</div>
+                                    </div>
+                                </article>
+                                <article class="b4-adaptasi-card b4-toggle-card" role="button" tabindex="0" aria-expanded="false" onclick="toggleB4Card(this)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();toggleB4Card(this);}">
+                                    <div class="b4-adaptasi-label">LINGKUNGAN</div>
+                                    <div class="b4-card-front">
+                                        <img src="templates/bagian4/adaptasi-lingkungan.webp" alt="Adaptasi Lingkungan">
+                                        <div class="b4-card-hint"><i class="fa-regular fa-hand-pointer"></i> Klik untuk penjelasan</div>
+                                    </div>
+                                    <div class="b4-card-back">
+                                        <p>Peningkatan suhu di wilayah perkotaan dapat membuat lingkungan terasa semakin panas. Upaya adaptasi yang dapat dilakukan antara lain:</p>
+                                        <ul>
+                                            <li>Menambah ruang terbuka hijau.</li>
+                                            <li>Menanam pohon di sekitar rumah dan sekolah.</li>
+                                            <li>Membuat taman dan area teduh.</li>
+                                            <li>Mempertahankan keberadaan ruang hijau di lingkungan perkotaan.</li>
+                                        </ul>
+                                        <div class="b4-card-hint" style="margin:auto -14px -14px;"><i class="fa-regular fa-image"></i> Klik untuk lihat gambar</div>
+                                    </div>
+                                </article>
+                            </div>
+                        </section>
+
+                        <aside class="b4-side-stack">
+                            <section class="b4-side-card">
+                                <div class="b4-side-header"><i class="fa-solid fa-circle-question"></i> Fakta Menarik</div>
+                                <p class="b4-side-question">Mengapa ruang terbuka hijau penting bagi perkotaan?</p>
+                                <p style="font-size:0.79rem; color:#1e293b; line-height:1.52;">
+                                    Pohon dan tumbuhan dapat memberikan keteduhan serta membantu menurunkan suhu lingkungan melalui proses penguapan air. Oleh karena itu, keberadaan taman dan pepohonan dapat membantu mengurangi suhu panas di wilayah perkotaan.
+                                </p>
+                            </section>
+                        </aside>
+                    </div>
+
+                    <div class="bottom-nav">
+                        <button type="button" onclick="navigateTo('b4-step2')" class="btn-nav btn-prev"><i class="fa-solid fa-arrow-left"></i><span>Sebelumnya</span></button>
+                        <button type="button" onclick="navigateTo('b4-step4')" class="btn-nav btn-next"><span>Selanjutnya</span><i class="fa-solid fa-arrow-right"></i></button>
+                    </div>
+                </main>
+            </div>
+
+            <!-- ============================================================= -->
+            <!-- PAGE: BAGIAN 4 - STEP 4 (25.jpg & 26.jpg - Toggle View)       -->
+            <!-- ============================================================= -->
+            <div id="page-b4-step4" class="subpage">
+                <section class="page-hero">
+                    <div class="page-hero-inner">
+                        <nav class="breadcrumb">
+                            <a onclick="navigateTo('home')">Beranda</a>
+                            <i class="fa-solid fa-chevron-right" style="font-size: 0.65rem;"></i>
+                            <a onclick="navigateTo('b4-step1')">Bagian 4</a>
+                            <i class="fa-solid fa-chevron-right" style="font-size: 0.65rem;"></i>
+                            <span class="current">4. Memahami Kebutuhan</span>
+                        </nav>
+                        <h1 class="page-title">4. Memahami Kebutuhan dalam Menghadapi Permasalahan Lingkungan</h1>
+                        <p class="page-desc">
+                            Setiap permasalahan lingkungan memiliki karakteristik yang berbeda. Oleh karena itu, kita perlu memahami kondisi dan kebutuhan yang ada sebelum menentukan tindakan yang tepat.
+                        </p>
+                    </div>
+                </section>
+
+                <main class="content">
+                    <div class="stepper-card" data-b4-step="4"></div>
+
+                    <div class="b4-main-grid-wide">
+                        <section class="card-box">
+                            <div class="b4-toggle-bar">
+                                <span class="card-subtitle" style="margin:0;">Klik setiap kartu untuk melihat kondisi dan hal yang perlu diperhatikan.</span>
+                                <button type="button" class="b4-toggle-btn" onclick="toggleAllB4Cards('kebutuhan', this)">Buka Semua</button>
+                            </div>
+
+                            <div class="b4-need-grid" data-b4-grid="kebutuhan">
+                                <article class="b4-need-card b4-toggle-card" role="button" tabindex="0" aria-expanded="false" onclick="toggleB4Card(this)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();toggleB4Card(this);}">
+                                    <div class="b4-need-header">KEKERINGAN</div>
+                                    <div class="b4-card-front">
+                                        <img src="templates/bagian4/kekeringan.webp" alt="Kekeringan">
+                                        <div class="b4-card-hint"><i class="fa-regular fa-hand-pointer"></i> Klik untuk analisis</div>
+                                    </div>
+                                    <div class="b4-card-back">
+                                        <div class="b4-need-sub">Kondisi yang Terjadi</div>
+                                        <p>Berkurangnya curah hujan dan meningkatnya penguapan dapat mengurangi ketersediaan air di suatu wilayah. Kondisi ini dapat mengganggu pemenuhan kebutuhan air masyarakat dan kegiatan pertanian.</p>
+                                        <div class="b4-need-sub">Hal yang Perlu Diperhatikan</div>
+                                        <ul>
+                                            <li>Ketersediaan sumber air.</li>
+                                            <li>Kebutuhan air masyarakat.</li>
+                                            <li>Kebutuhan air untuk kegiatan pertanian.</li>
+                                        </ul>
+                                        <div class="b4-card-hint" style="margin:auto -14px -14px;"><i class="fa-regular fa-image"></i> Klik untuk lihat gambar</div>
+                                    </div>
+                                </article>
+                                <article class="b4-need-card b4-toggle-card" role="button" tabindex="0" aria-expanded="false" onclick="toggleB4Card(this)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();toggleB4Card(this);}">
+                                    <div class="b4-need-header">BANJIR</div>
+                                    <div class="b4-card-front">
+                                        <img src="templates/bagian4/banjir.webp" alt="Banjir">
+                                        <div class="b4-card-hint"><i class="fa-regular fa-hand-pointer"></i> Klik untuk analisis</div>
+                                    </div>
+                                    <div class="b4-card-back">
+                                        <div class="b4-need-sub">Kondisi yang Terjadi</div>
+                                        <p>Hujan dengan intensitas tinggi dapat meningkatkan aliran air di permukaan tanah. Risiko banjir juga dapat meningkat ketika daerah resapan berkurang akibat perubahan penggunaan lahan dan perkembangan kawasan perkotaan.</p>
+                                        <div class="b4-need-sub">Hal yang Perlu Diperhatikan</div>
+                                        <ul>
+                                            <li>Kondisi saluran drainase.</li>
+                                            <li>Kemampuan tanah menyerap air.</li>
+                                            <li>Kondisi daerah resapan dan aliran air di sekitar permukiman.</li>
+                                        </ul>
+                                        <div class="b4-card-hint" style="margin:auto -14px -14px;"><i class="fa-regular fa-image"></i> Klik untuk lihat gambar</div>
+                                    </div>
+                                </article>
+                                <article class="b4-need-card b4-toggle-card" role="button" tabindex="0" aria-expanded="false" onclick="toggleB4Card(this)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();toggleB4Card(this);}">
+                                    <div class="b4-need-header">PENINGKATAN SUHU LINGKUNGAN</div>
+                                    <div class="b4-card-front">
+                                        <img src="templates/bagian4/peningkatan-suhu.webp" alt="Peningkatan Suhu Lingkungan">
+                                        <div class="b4-card-hint"><i class="fa-regular fa-hand-pointer"></i> Klik untuk analisis</div>
+                                    </div>
+                                    <div class="b4-card-back">
+                                        <div class="b4-need-sub">Kondisi yang Terjadi</div>
+                                        <p>Wilayah perkotaan dengan banyak bangunan dan sedikit ruang hijau dapat mengalami suhu lingkungan yang lebih tinggi. Kondisi ini dapat meningkatkan paparan panas bagi masyarakat.</p>
+                                        <div class="b4-need-sub">Hal yang Perlu Diperhatikan</div>
+                                        <ul>
+                                            <li>Ketersediaan ruang terbuka hijau.</li>
+                                            <li>Keberadaan pohon dan area teduh.</li>
+                                            <li>Kondisi lingkungan tempat masyarakat beraktivitas.</li>
+                                        </ul>
+                                        <div class="b4-card-hint" style="margin:auto -14px -14px;"><i class="fa-regular fa-image"></i> Klik untuk lihat gambar</div>
+                                    </div>
+                                </article>
+                            </div>
+                        </section>
+
+                        <aside class="b4-side-stack">
+                            <section class="b4-side-card">
+                                <div class="b4-side-header"><i class="fa-solid fa-clipboard-question"></i> Kenali Kondisi, Pahami Kebutuhan</div>
+                                <div class="b4-case-pill">
+                                    <strong>Perhatikan kasus berikut!</strong><br>
+                                    Sebuah desa mengalami kekeringan selama musim kemarau. Air di sungai mulai berkurang, beberapa sumur mengering, dan warga harus menggunakan air secara bergantian. Sementara itu, para petani masih membutuhkan air untuk mengairi sawah.
+                                </div>
+                                <p class="b4-side-question">Jika kamu diminta membantu memahami kondisi desa tersebut, aspek apa yang perlu menjadi perhatian sebelum menentukan tindakan?</p>
+
+                                <div id="b4QuizOptions">
+                                    <label class="b4-quiz-option"><input type="radio" name="b4_s4_quiz" value="A"><span>A. Kebutuhan air warga dan petani serta ketersediaan sumber air.</span></label>
+                                    <label class="b4-quiz-option"><input type="radio" name="b4_s4_quiz" value="B"><span>B. Jumlah rumah penduduk dan bentuk bangunan di sekitar sungai.</span></label>
+                                    <label class="b4-quiz-option"><input type="radio" name="b4_s4_quiz" value="C"><span>C. Jenis kendaraan warga dan jarak rumah menuju pusat desa.</span></label>
+                                    <label class="b4-quiz-option"><input type="radio" name="b4_s4_quiz" value="D"><span>D. Luas jalan desa dan jumlah fasilitas umum yang tersedia.</span></label>
+                                </div>
+                            </section>
+                        </aside>
+                    </div>
+
+                    <div class="bottom-nav">
+                        <button type="button" onclick="navigateTo('b4-step3')" class="btn-nav btn-prev"><i class="fa-solid fa-arrow-left"></i><span>Sebelumnya</span></button>
+                        <button type="button" onclick="navigateTo('b4-step5')" class="btn-nav btn-next"><span>Selanjutnya</span><i class="fa-solid fa-arrow-right"></i></button>
+                    </div>
+                </main>
+            </div>
+
+            <!-- ============================================================= -->
+            <!-- PAGE: BAGIAN 4 - STEP 5 (27.jpg)                              -->
+            <!-- ============================================================= -->
+            <div id="page-b4-step5" class="subpage">
+                <section class="page-hero">
+                    <div class="page-hero-inner">
+                        <nav class="breadcrumb">
+                            <a onclick="navigateTo('home')">Beranda</a>
+                            <i class="fa-solid fa-chevron-right" style="font-size: 0.65rem;"></i>
+                            <a onclick="navigateTo('b4-step1')">Bagian 4</a>
+                            <i class="fa-solid fa-chevron-right" style="font-size: 0.65rem;"></i>
+                            <span class="current">5. Menilai Kualitas Upaya</span>
+                        </nav>
+                        <h1 class="page-title">5. Menilai Kualitas Upaya Menghadapi Permasalahan Lingkungan</h1>
+                        <p class="page-desc">
+                            Tidak semua tindakan yang bertujuan memperbaiki lingkungan selalu memberikan hasil yang diharapkan. Suatu upaya perlu dipertimbangkan berdasarkan manfaat yang dapat dihasilkan, kemungkinan pelaksanaannya, serta dampaknya terhadap lingkungan dan masyarakat.
+                        </p>
+                    </div>
+                </section>
+
+                <main class="content">
+                    <div class="stepper-card" data-b4-step="5"></div>
+
+                    <section class="card-box">
+                        <div style="text-align:center;">
+                            <div class="b4-section-pill">Tiga Hal untuk Menilai Suatu Upaya</div>
+                        </div>
+
+                        <div class="b4-eval-grid">
+                            <article class="b4-eval-card green">
+                                <div class="b4-eval-head">
+                                    <span class="b4-eval-num">1</span>
+                                    <h3>Efektivitas Upaya</h3>
+                                </div>
+                                <p class="b4-eval-desc">Apakah tindakan yang dilakukan benar-benar dapat membantu mengatasi permasalahan yang dituju?</p>
+                                <div>
+                                    <p class="b4-eval-sub">Hal yang perlu dipahami:</p>
+                                    <ul class="b4-eval-list">
+                                        <li>Apakah tindakan sesuai dengan permasalahan?</li>
+                                        <li>Apakah tindakan dapat mengurangi risiko atau menghasilkan perubahan yang diharapkan?</li>
+                                        <li>Apakah manfaatnya dapat dirasakan oleh pihak yang membutuhkan?</li>
+                                    </ul>
+                                </div>
+                            </article>
+
+                            <article class="b4-eval-card blue">
+                                <div class="b4-eval-head">
+                                    <span class="b4-eval-num">2</span>
+                                    <h3>Kelayakan Pelaksanaan</h3>
+                                </div>
+                                <p class="b4-eval-desc">Apakah tindakan memungkinkan untuk dilaksanakan sesuai dengan kondisi yang tersedia?</p>
+                                <div>
+                                    <p class="b4-eval-sub">Hal yang perlu dipahami:</p>
+                                    <ul class="b4-eval-list">
+                                        <li>Apakah alat dan bahan tersedia?</li>
+                                        <li>Apakah biaya dan tenaga yang diperlukan memungkinkan?</li>
+                                        <li>Apakah tindakan dapat dilaksanakan dan dipelihara?</li>
+                                    </ul>
+                                </div>
+                            </article>
+
+                            <article class="b4-eval-card purple">
+                                <div class="b4-eval-head">
+                                    <span class="b4-eval-num">3</span>
+                                    <h3>Dampak dan Konsekuensi</h3>
+                                </div>
+                                <p class="b4-eval-desc">Apakah tindakan memberikan manfaat tanpa menimbulkan dampak negatif lain?</p>
+                                <div>
+                                    <p class="b4-eval-sub">Hal yang perlu dipahami:</p>
+                                    <ul class="b4-eval-list">
+                                        <li>Apakah tindakan memberikan manfaat tambahan?</li>
+                                        <li>Apakah ada pihak atau lingkungan yang dirugikan?</li>
+                                        <li>Apakah terdapat dampak lain yang perlu diantisipasi?</li>
+                                    </ul>
+                                </div>
+                            </article>
+                        </div>
+                    </section>
+
+                    <div class="bottom-nav">
+                        <button type="button" onclick="navigateTo('b4-step4')" class="btn-nav btn-prev"><i class="fa-solid fa-arrow-left"></i><span>Sebelumnya</span></button>
+                        <button type="button" onclick="navigateTo('b4-step6')" class="btn-nav btn-next"><span>Selanjutnya</span><i class="fa-solid fa-arrow-right"></i></button>
+                    </div>
+                </main>
+            </div>
+
+            <!-- ============================================================= -->
+            <!-- PAGE: BAGIAN 4 - STEP 6 (28.jpg)                              -->
+            <!-- ============================================================= -->
+            <div id="page-b4-step6" class="subpage">
+                <section class="page-hero">
+                    <div class="page-hero-inner">
+                        <nav class="breadcrumb">
+                            <a onclick="navigateTo('home')">Beranda</a>
+                            <i class="fa-solid fa-chevron-right" style="font-size: 0.65rem;"></i>
+                            <a onclick="navigateTo('b4-step1')">Bagian 4</a>
+                            <i class="fa-solid fa-chevron-right" style="font-size: 0.65rem;"></i>
+                            <span class="current">6. Manfaat dan Dampak Upaya</span>
+                        </nav>
+                        <h1 class="page-title">6. Mempertimbangkan Manfaat dan Dampak Suatu Upaya</h1>
+                        <p class="page-desc">
+                            Setiap upaya menghadapi perubahan iklim memiliki manfaat dan kemungkinan dampak yang berbeda. Oleh karena itu, diperlukan pertimbangan agar tindakan yang dilakukan dapat memberikan manfaat secara optimal.
+                        </p>
+                    </div>
+                </section>
+
+                <main class="content">
+                    <div class="stepper-card" data-b4-step="6"></div>
+
+                    <div class="b4-s6-grid">
+                        <article class="b4-s6-card">
+                            <div class="b4-section-pill green" style="margin-bottom:0;"><span class="pill-icon"><i class="fa-solid fa-leaf"></i></span> A. Manfaat Bersama (Co-benefits)</div>
+                            <p>
+                                Beberapa tindakan untuk menghadapi perubahan iklim dapat memberikan lebih dari satu manfaat. Artinya, suatu tindakan tidak hanya membantu mengurangi emisi atau menghadapi dampak perubahan iklim, tetapi juga dapat memberikan manfaat tambahan bagi lingkungan dan masyarakat.
+                            </p>
+                            <div class="b4-example-pill">Contoh : Pengembangan Ruang Terbuka Hijau</div>
+                            <p style="font-weight:600; margin-bottom:-4px;">Pengembangan taman kota dan penanaman pohon dapat memberikan beberapa manfaat sekaligus :</p>
+                            <ol style="padding-left:18px; font-size:0.82rem; color:#1e293b; line-height:1.58;">
+                                <li>Membantu menyerap karbon dioksida melalui proses fotosintesis.</li>
+                                <li>Memberikan keteduhan dan membantu mengurangi suhu lingkungan.</li>
+                                <li>Menyediakan ruang terbuka yang dapat dimanfaatkan masyarakat.</li>
+                            </ol>
+                        </article>
+
+                        <article class="b4-s6-card">
+                            <div class="b4-section-pill" style="margin-bottom:0;"><span class="pill-icon"><i class="fa-solid fa-scale-balanced"></i></span> B. Pertimbangan Dampak yang Berbeda (Trade-offs)</div>
+                            <p>
+                                Tidak semua tindakan untuk menghadapi perubahan iklim memberikan manfaat yang sama pada setiap aspek. Terkadang, suatu tindakan dapat membantu mencapai satu tujuan, tetapi menimbulkan konsekuensi yang kurang menguntungkan bagi tujuan lainnya. Kondisi ini disebut <em>trade-offs</em>.
+                            </p>
+                            <div class="b4-example-pill">Contoh : Pengembangan Pendingin Ruangan</div>
+                            <div class="b4-tradeoff-split">
+                                <div class="b4-tradeoff-box good">
+                                    <h4><i class="fa-solid fa-circle-check"></i> Manfaat bagi Adaptasi</h4>
+                                    <ul>
+                                        <li>Membantu mengurangi paparan suhu panas.</li>
+                                        <li>Meningkatkan kenyamanan masyarakat saat suhu udara tinggi.</li>
+                                    </ul>
+                                </div>
+                                <div class="b4-tradeoff-box warn">
+                                    <h4><i class="fa-solid fa-circle-exclamation"></i> Potensi Dampak terhadap Mitigasi</h4>
+                                    <ul>
+                                        <li>Meningkatkan kebutuhan energi listrik.</li>
+                                        <li>Berpotensi menambah emisi gas rumah kaca apabila listrik dihasilkan dari pembakaran bahan bakar fosil.</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="bottom-nav">
+                        <button type="button" onclick="navigateTo('b4-step5')" class="btn-nav btn-prev"><i class="fa-solid fa-arrow-left"></i><span>Sebelumnya</span></button>
+                        <button type="button" onclick="finishBagian4()" class="btn-nav btn-next"><span>Selesai &amp; Simpan</span><i class="fa-solid fa-circle-check"></i></button>
+                    </div>
+                </main>
+            </div>
 
         </div>
     </div>
@@ -5352,9 +6553,13 @@
             if (navB2) navB2.classList.remove('active');
             const navB3 = document.getElementById('nav-bagian3');
             if (navB3) navB3.classList.remove('active');
+            const navB4 = document.getElementById('nav-bagian4');
+            if (navB4) navB4.classList.remove('active');
 
             if (pageId === 'home') {
                 document.getElementById('nav-home').classList.add('active');
+            } else if (pageId.startsWith('b4-step')) {
+                if (navB4) navB4.classList.add('active');
             } else if (pageId.startsWith('b3-step')) {
                 if (navB3) navB3.classList.add('active');
             } else if (pageId.startsWith('b2-step')) {
@@ -5735,8 +6940,128 @@
             navigateTo('home');
         }
 
+        const B4_STEPS = [
+            { n: 1, label: 'Perubahan Lingkungan<br>dan Kehidupan' },
+            { n: 2, label: 'Mitigasi Pemanasan<br>Global' },
+            { n: 3, label: 'Adaptasi terhadap<br>Dampak' },
+            { n: 4, label: 'Memahami<br>Kebutuhan' },
+            { n: 5, label: 'Menilai<br>Kualitas Upaya' },
+            { n: 6, label: 'Manfaat dan<br>Dampak Upaya' }
+        ];
+
+        function initB4Steppers() {
+            document.querySelectorAll('.stepper-card[data-b4-step]').forEach(card => {
+                const active = Number(card.getAttribute('data-b4-step'));
+                card.innerHTML = B4_STEPS.map((s, idx) => {
+                    const cls = s.n === active ? 'step-item active' : 'step-item';
+                    const line = idx < B4_STEPS.length - 1 ? '<div class="step-line"></div>' : '';
+                    return `<a onclick="navigateTo('b4-step${s.n}')" class="${cls}"><span class="step-badge">${s.n}</span><span class="step-label">${s.label}</span></a>${line}`;
+                }).join('');
+            });
+        }
+
+        function toggleB4Card(card) {
+            if (!card) return;
+            const isOpen = card.classList.toggle('is-open');
+            card.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+        }
+
+        function toggleAllB4Cards(group, btnEl) {
+            const cards = document.querySelectorAll(`[data-b4-grid="${group}"] .b4-toggle-card`);
+            if (!cards.length) return;
+            const anyClosed = Array.from(cards).some(c => !c.classList.contains('is-open'));
+            cards.forEach(c => {
+                c.classList.toggle('is-open', anyClosed);
+                c.setAttribute('aria-expanded', anyClosed ? 'true' : 'false');
+            });
+            if (btnEl) {
+                btnEl.textContent = anyClosed ? 'Tutup Semua' : 'Buka Semua';
+                btnEl.classList.toggle('active', anyClosed);
+            }
+        }
+
+        function switchB4Toggle(group, view, btnEl) {
+            document.querySelectorAll(`.b4-toggle-btn[data-b4-group="${group}"]`).forEach(btn => {
+                btn.classList.remove('active');
+                btn.setAttribute('aria-selected', 'false');
+            });
+            if (btnEl) {
+                btnEl.classList.add('active');
+                btnEl.setAttribute('aria-selected', 'true');
+            }
+
+            document.querySelectorAll(`[data-b4-panel^="${group}-"]`).forEach(el => {
+                el.style.display = 'none';
+            });
+            const target = document.querySelector(`[data-b4-panel="${group}-${view}"]`);
+            if (target) target.style.display = '';
+        }
+
+        function saveB4Answer(inputId, noteId, btnEl) {
+            const el = document.getElementById(inputId);
+            if (!el) return;
+            const val = el.value.trim();
+            if (!val) {
+                showToast('Tulis jawabanmu terlebih dahulu ya.');
+                el.focus();
+                return;
+            }
+            try {
+                localStorage.setItem('ls_' + inputId, val);
+            } catch (e) {}
+            const note = document.getElementById(noteId);
+            if (note) note.classList.add('show');
+            if (btnEl) {
+                btnEl.classList.add('saved');
+                btnEl.innerHTML = '<i class="fa-solid fa-check"></i><span>Tersimpan</span>';
+            }
+            showToast('Jawaban berhasil disimpan.');
+        }
+
+        function loadB4State() {
+            ['b4_s1_q', 'b4_s2_q'].forEach(id => {
+                try {
+                    const saved = localStorage.getItem('ls_' + id);
+                    const el = document.getElementById(id);
+                    if (saved && el) el.value = saved;
+                } catch (e) {}
+            });
+
+            document.querySelectorAll('#b4QuizOptions input[type="radio"]').forEach(radio => {
+                radio.addEventListener('change', () => {
+                    document.querySelectorAll('#b4QuizOptions .b4-quiz-option').forEach(opt => opt.classList.remove('selected'));
+                    radio.closest('.b4-quiz-option').classList.add('selected');
+                    try { localStorage.setItem('ls_b4_s4_quiz', radio.value); } catch (e) {}
+                });
+            });
+
+            try {
+                const savedQuiz = localStorage.getItem('ls_b4_s4_quiz');
+                if (savedQuiz) {
+                    const radio = document.querySelector(`#b4QuizOptions input[value="${savedQuiz}"]`);
+                    if (radio) {
+                        radio.checked = true;
+                        radio.closest('.b4-quiz-option').classList.add('selected');
+                    }
+                }
+            } catch (e) {}
+        }
+
+        function finishBagian4() {
+            const circles = document.querySelectorAll('#progres-section .step-circle');
+            if (circles[3]) circles[3].classList.add('completed');
+            const fill = document.getElementById('homeProgressFill');
+            const txt = document.getElementById('homeProgressText');
+            if (fill) fill.style.width = '100%';
+            if (txt) txt.textContent = '100%';
+            showToast('Selamat! Seluruh materi Bagian 4 telah selesai.');
+            navigateTo('home');
+        }
+
         document.addEventListener('DOMContentLoaded', () => {
             initB3Steppers();
+            initB4Steppers();
+            loadB4State();
         });
     </script>
 
